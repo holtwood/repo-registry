@@ -1,10 +1,10 @@
 {
-  "audited_at": "2026-11-20",
+  "audited_at": "2026-12-07",
   "accounts": {
     "holtwood": {
-      "public": 13,
-      "private": 18,
-      "forks": 0,
+      "public": 14,
+      "private": 24,
+      "forks": 1,
       "note": "个人身份 / 索引 / 私有实验"
     },
     "holtwood-systems": {
@@ -15,7 +15,7 @@
     },
     "holtwood-arena": {
       "public": 6,
-      "private": 32,
+      "private": 35,
       "forks": 0,
       "note": "比赛与 benchmark"
     },
@@ -167,7 +167,8 @@
           "resume": "低（练习记录，不作作品集主线）"
         }
       },
-      "links_ok": true
+      "links_ok": true,
+      "license": "MIT"
     },
     {
       "name": "awesome-cursorrules-zh",
@@ -243,7 +244,7 @@
       "upstream": "LingyiChen-AI/JadeAI",
       "priority": "无",
       "ahead": 166,
-      "behind": 2
+      "behind": 6
     },
     {
       "name": "cuda-samples",
@@ -378,7 +379,7 @@
       "property": "fork",
       "upstream": "Dao-AILab/flash-attention",
       "ahead": 2,
-      "behind": 111,
+      "behind": 138,
       "language": "Python/CUDA",
       "priority": "P2",
       "categories": [
@@ -396,7 +397,7 @@
       "property": "fork",
       "upstream": "flashinfer-ai/flashinfer",
       "ahead": 8,
-      "behind": 3447,
+      "behind": 3741,
       "language": "Python/CUDA",
       "priority": "P2",
       "categories": [
@@ -414,7 +415,7 @@
       "property": "fork",
       "upstream": "vllm-project/vllm",
       "ahead": 14,
-      "behind": 6234,
+      "behind": 7308,
       "language": "Python",
       "priority": "P2",
       "categories": [
@@ -432,7 +433,7 @@
       "property": "fork",
       "upstream": "sgl-project/sglang",
       "ahead": 12,
-      "behind": 6703,
+      "behind": 8049,
       "language": "Python",
       "priority": "P2",
       "categories": [
@@ -450,7 +451,7 @@
       "property": "fork",
       "upstream": "NVIDIA/TensorRT-LLM",
       "ahead": 1,
-      "behind": 3022,
+      "behind": 3522,
       "language": "Python/C++",
       "priority": "P2",
       "categories": [
@@ -468,7 +469,7 @@
       "property": "fork",
       "upstream": "triton-lang/triton",
       "ahead": 0,
-      "behind": 804,
+      "behind": 915,
       "language": "MLIR",
       "priority": "P2",
       "categories": [
@@ -486,7 +487,7 @@
       "property": "fork",
       "upstream": "apache/tvm",
       "ahead": 1,
-      "behind": 451,
+      "behind": 458,
       "language": "Python",
       "priority": "P3",
       "categories": [
@@ -504,7 +505,7 @@
       "property": "fork",
       "upstream": "ModelTC/LightLLM",
       "ahead": 12,
-      "behind": 155,
+      "behind": 177,
       "language": "Python",
       "priority": "P2",
       "categories": [
@@ -522,7 +523,7 @@
       "property": "fork",
       "upstream": "gpu-mode/lectures",
       "ahead": 3,
-      "behind": 1,
+      "behind": 2,
       "language": "Notebook",
       "priority": "P1",
       "categories": [
@@ -603,7 +604,7 @@
       "notes": {
         "forks-and-translations": "Triton Inference Server 教程（注意与 Triton 语言区分）"
       },
-      "links_ok": true
+      "links_ok": false
     },
     {
       "name": "ompi",
@@ -612,7 +613,7 @@
       "property": "fork",
       "upstream": "open-mpi/ompi",
       "ahead": 13,
-      "behind": 528,
+      "behind": 601,
       "language": "C",
       "priority": "P3",
       "categories": [
@@ -635,7 +636,7 @@
       "property": "fork",
       "upstream": "ArcSurge/Termius-Pro-zh_CN",
       "ahead": 18,
-      "behind": 14,
+      "behind": 21,
       "language": "Python",
       "priority": "无",
       "categories": [
@@ -1056,7 +1057,7 @@
       "language": "Go",
       "priority": "无",
       "ahead": 0,
-      "behind": 15
+      "behind": 21
     },
     {
       "name": "axonhub",
@@ -1074,7 +1075,7 @@
       "language": "Go",
       "priority": "无",
       "ahead": 0,
-      "behind": 270
+      "behind": 336
     },
     {
       "name": "fruit-ninja-dojo",
@@ -1128,7 +1129,7 @@
       "language": "TypeScript",
       "priority": "无",
       "ahead": 0,
-      "behind": 84
+      "behind": 92
     },
     {
       "name": "patch-devin",
@@ -1271,7 +1272,7 @@
       "visibility": "public",
       "property": "org-project",
       "language": "Python",
-      "license": "",
+      "license": "MIT",
       "contributors": "holtwood",
       "priority": "P0",
       "categories": [
@@ -1296,7 +1297,7 @@
       "visibility": "public",
       "property": "org-project",
       "language": "C",
-      "license": "",
+      "license": "MIT",
       "contributors": "holtwood",
       "priority": "P1",
       "categories": [
@@ -1373,7 +1374,8 @@
           "resume": "中（有公开榜单与硬件绑定的性能数字）"
         }
       },
-      "links_ok": true
+      "links_ok": true,
+      "license": "MIT"
     }
   ],
   "retired": [

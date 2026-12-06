@@ -5,6 +5,7 @@
 ## [2026-12-02]
 
 ### Changed
+- 数据快照更新（2026-12-07）：ahead/behind 与链接状态已刷新；四个公开仓的许可字段补为 MIT
 - 本地工作区终态对齐 `~/github/<账号>/<仓库名>`：解散 `open-infra-ai/` 幻影并排工作区
   （9 个重复克隆无独有分支/未推送内容，随 `third_party/` 一并清除，释放约 34 GB；
   GGUF 模型文件迁 `holtwood-systems/models/` 保持各仓 `../models/` 复现命令有效，
