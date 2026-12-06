@@ -18,6 +18,7 @@ import json
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,12 +48,22 @@ def fetch_repo_list(account):
 
 
 def fetch_repo_meta(account, name):
-    """gh api repos/{a}/{n} -> (visibility, parent_full_name, is_fork, default_branch, language)"""
-    r = gh(["api", f"repos/{account}/{name}", "--jq",
-            ".visibility, .parent.full_name, .fork, .default_branch, .language"],
-           check=False)
-    if r.returncode != 0:
-        return None
+    """gh api repos/{a}/{n} -> (visibility, parent_full_name, is_fork, default_branch, language)
+
+    返回 None 只代表仓库确实不可达（HTTP 404 / 451）。网络抖动与 5xx 重试两次，
+    仍失败就抛 RuntimeError，由调用方跳过该仓：瞬时错误不能被写成 links_ok=false。
+    """
+    args = ["api", f"repos/{account}/{name}", "--jq",
+            ".visibility, .parent.full_name, .fork, .default_branch, .language"]
+    for attempt in range(3):
+        r = gh(args, check=False)
+        if r.returncode == 0:
+            break
+        if "HTTP 404" in r.stderr or "HTTP 451" in r.stderr:
+            return None
+        if attempt == 2:
+            raise RuntimeError(f"gh {' '.join(args)} failed: {r.stderr.strip()}")
+        time.sleep(2)
     lines = r.stdout.strip().splitlines()
     return (lines[0].strip().lower() if len(lines) > 0 else "",
             lines[1].strip() if len(lines) > 1 and lines[1].strip() != "null" else "",
@@ -120,7 +131,11 @@ def main():
         name, acct = repo["name"], repo["account"]
         if name == ".github":
             continue
-        meta = fetch_repo_meta(acct, name)
+        try:
+            meta = fetch_repo_meta(acct, name)
+        except RuntimeError as e:
+            print(f"WARN: 跳过 {acct}/{name}，保留上次结果: {e}", file=sys.stderr)
+            continue
         if meta is None:
             if f"{acct}/{name}" not in KNOWN_UNREACHABLE:
                 changes.append(f"{acct}/{name}: 404/不可达")
