@@ -415,7 +415,7 @@
       "property": "fork",
       "upstream": "vllm-project/vllm",
       "ahead": 14,
-      "behind": 7308,
+      "behind": 7309,
       "language": "Python",
       "priority": "P2",
       "categories": [
@@ -433,7 +433,7 @@
       "property": "fork",
       "upstream": "sgl-project/sglang",
       "ahead": 12,
-      "behind": 8049,
+      "behind": 8067,
       "language": "Python",
       "priority": "P2",
       "categories": [
@@ -469,7 +469,7 @@
       "property": "fork",
       "upstream": "triton-lang/triton",
       "ahead": 0,
-      "behind": 915,
+      "behind": 920,
       "language": "MLIR",
       "priority": "P2",
       "categories": [
@@ -604,7 +604,7 @@
       "notes": {
         "forks-and-translations": "Triton Inference Server 教程（注意与 Triton 语言区分）"
       },
-      "links_ok": false
+      "links_ok": true
     },
     {
       "name": "ompi",
@@ -613,7 +613,7 @@
       "property": "fork",
       "upstream": "open-mpi/ompi",
       "ahead": 13,
-      "behind": 601,
+      "behind": 603,
       "language": "C",
       "priority": "P3",
       "categories": [
@@ -1265,6 +1265,25 @@
         "tools-and-unrelated": "Command Code 状态栏"
       },
       "links_ok": true
+    },
+    {
+      "name": "devinmonitor",
+      "account": "holtwood",
+      "visibility": "public",
+      "property": "fork",
+      "upstream": "garywhat/devinmonitor",
+      "language": "Go",
+      "license": "MIT",
+      "priority": "无",
+      "categories": [
+        "forks-and-translations"
+      ],
+      "notes": {
+        "forks-and-translations": "Devin CLI 的 Token 与成本监控 TUI；自用 fork"
+      },
+      "links_ok": true,
+      "ahead": 0,
+      "behind": 0
     },
     {
       "name": "perf-race-lab",
