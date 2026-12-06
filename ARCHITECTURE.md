@@ -72,6 +72,7 @@
 | `-guide` / `-foundations` | 教学与学习主线 | `cpp-high-performance-guide` `cuda-foundations` |
 | `-plan` / `-prep` / `-kit` | 计划、求职资料、工具集 | `ai-infra-serving-study-plan`（另有私有执行仓与私有工具集） |
 | `-lab` | 实验体系 | 私有实验仓（名称不公开） |
+| `-playbook` | 跨赛事方法论知识库：如何设计、如何验证、如何止损 | 私有方法库（名称不公开） |
 | `-site` | 站点仓库 | `imshane-site` |
 | `-server` | 与同名项目配套的服务端 | `cloud-bench` 配套服务端（私有） |
 | `-minigame` | 微信小游戏（区别于小程序） | 个人小程序仓（私有） |
@@ -104,6 +105,8 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
 - **有 Pages 站点的仓库必须填 homepage**，且指向当前组织名下的 URL。组织改名不会重定向项目站点，
   旧组织域名的链接会直接 404（2026-11 已修复 `open-infra-ai.github.io` 与 `open-genomics.github.io` 的历史死链）。
 - 文档载体固定为 README / `docs/` / Pages；不启用 Wiki 与 Projects 作为文档源（保持默认或关闭即可）。
+- 组织级默认社区健康文件（CONTRIBUTING / SECURITY / PR 模板）放该组织的 `.github` 仓，对该组织所有仓库生效，
+  不必逐仓复制。许可证没有默认值，按仓添加；公开仓必须有，私有仓转公开前补齐。
 
 ## 8. 运维要求
 
@@ -143,6 +146,9 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
   空占位目录不留（要有东西才建目录）。
 - 例外：`holtwood-arena/groups/` 是 `arena.py link` 生成的软链接视图，属于工具产物，保留；
   只生成 `cannjudge/`、`events/`、`organization/` 三棵语义树，旧的平铺别名已移除。
+- 例外（2026-12-07）：账号目录根的 `AGENTS.md` 与 `.agents/skills/` 同样是 `arena.py link` 生成的软链入口，
+  正文与技能源码在该组织的索引仓维护；在镜像根开启的代理会话由此读到组织规则与组织级 skill。
+  它们不进版本库，删掉后重跑 `link` 即可重建。
 - 例外：`holtwood-arena/flagos/` 是 FlagOS 系列的内部分组容器，具体仓库与路径由
   `arena-index/arena.yaml` 的 `local_dir` 定义；账号目录下不再平铺 `flagos-s2-*`。
 - 例外（2026-12-02）：`holtwood-arena/cannjudge/` 是 CANN 赛季的机级自含工作区
