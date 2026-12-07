@@ -146,7 +146,7 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
   空占位目录不留（要有东西才建目录）。
 - 例外：`holtwood-arena/groups/` 是 `arena.py link` 生成的软链接视图，属于工具产物，保留；
   只生成 `cannjudge/`、`events/`、`organization/` 三棵语义树，旧的平铺别名已移除。
-- 例外（2026-12-07）：账号目录根的 `AGENTS.md` 与 `.agents/skills/` 同样是 `arena.py link` 生成的软链入口，
+- 例外（2026-12-07）：账号目录根的 `AGENTS.md`、`CLAUDE.md` 与 `.agents/skills/` 同样是 `arena.py link` 生成的软链入口，
   正文与技能源码在该组织的索引仓维护；在镜像根开启的代理会话由此读到组织规则与组织级 skill。
   它们不进版本库，删掉后重跑 `link` 即可重建。
 - 例外：`holtwood-arena/flagos/` 是 FlagOS 系列的内部分组容器，具体仓库与路径由
