@@ -7,6 +7,8 @@
 
 ### Changed
 - 运行每周审计刷新 fork ahead/behind 与账号统计；`audited_at` 更新为 2026-12-08。
+- 安全 baseline 批量启用：47 个公开、未归档、非 fork 仓已开启 Dependabot vulnerability alerts、automated security fixes、secret scanning 与 push protection。
+
 - 说明：`holtwood/lsix` 因 DMCA 451 属于审计脚本登记的长期不可达条目，账号实时计数与主题收录条目数不应直接相等。
 
 ## [2026-12-08]
