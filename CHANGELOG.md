@@ -2,6 +2,13 @@
 
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
+## [2026-12-08]
+
+### Fixed
+- 泛化历史 changelog 中两个不应公开的确切私有仓名；此修改只降低当前 HEAD 暴露面，不声称清除公开 Git 历史。
+- 将 ADR 中内部组件的确切名称改为类别描述，并修正 PAT 仍失效的过期状态记录。
+- 新增 push/PR 门禁：运行生成器测试并检查生成文件与磁盘一致。
+
 ## [2026-12-02]
 
 ### Changed
@@ -14,9 +21,9 @@
 - `race/`、`cannjudge/` 并入 `holtwood-arena/`：cannjudge 作为自含机级工作区整体迁移
   （lane 结构与 ec_tools 软链不变），flagos 保持 ADR §10 分组容器例外。
 - 组织改名本地同步：`open-genomics` → `holtwood-genomics` 目录与 13 个 remote；
-  `career-prep`（个人号）、`tensortonic-solutions`（arena）、`JadeAI`（forks）本地归位；
+  一个个人号私有执行仓、`tensortonic-solutions`（arena）、`JadeAI`（forks）本地归位；
   本地目录名与仓库实名对齐（`ai-infra-serving-study-plan`、`repo-registry`、`stars-index`、
-  `repo-registry-private`、`chip-2026-task1-patientphex`、flagos 小写实名）。
+  本 registry 的私有对照仓、`chip-2026-task1-patientphex`、flagos 小写实名）。
 - 分支：个人号 4 个私有仓与 cuda-foundations、cpp-high-performance-guide、bitcal 完成
   master→main（CI 分支触发同步修复，Pages 源与分支保护随迁）；**其余存量 master 遵照
   ARCHITECTURE §10 不批量改名，维持现状**。此为先前一次性小范围执行，不构成批量改名先例。

@@ -121,10 +121,11 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
 
 ## 9. 未决事项
 
-以下两项需要人工在网页端操作，脚本或 API 无法代为完成：
+以下事项需要人工在网页端操作，脚本或 API 无法代为完成：
 
-1. **`holtwood/repo-registry` 的 `AUDIT_TOKEN` 与 `holtwood/stars-index` 的 `STARS_TOKEN` 未轮换**。两个 workflow 自 2026-11-09 起持续报 `Bad credentials (HTTP 401)`；索引目前靠本地手动审计维持（见 §8）。
-2. **`electronic` 组织不可管理**。`GET /orgs/electronic/teams` 返回 403，说明当前账号不是其 admin，因此无法删除或改描述。它不属于本架构，保持现状即可。
+1. **`electronic` 组织不可管理**。`GET /orgs/electronic/teams` 返回 403，说明当前账号不是其 admin，因此无法删除或改描述。它不属于本架构，保持现状即可。
+
+已完成：`AUDIT_TOKEN` 与 `STARS_TOKEN` 已轮换；`repo-registry` weekly audit 自 2026-11-19 起多次成功，`stars-index` Sync Stars 自 2026-11-20 起连续成功（2026-12-08 核验）。
 
 已完成：`open-genomics` → `holtwood-genomics` 组织改名（2026-11-19）。本地目录、13 个仓库的 `origin`、Pages 域名引用与索引数据均已同步；旧项目站点不重定向，因此文档中的 `*.github.io` 必须使用新域名。
 
@@ -152,7 +153,7 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
 - 例外：`holtwood-arena/flagos/` 是 FlagOS 系列的内部分组容器，具体仓库与路径由
   `arena-index/arena.yaml` 的 `local_dir` 定义；账号目录下不再平铺 `flagos-s2-*`。
 - 例外（2026-12-02）：`holtwood-arena/cannjudge/` 是 CANN 赛季的机级自含工作区
-  （lane 目录、`ledger`/`rankwatch`/`shared-infra`/`cann-ops-playbook` 以其内部名为准），
+  （lane 目录及内部台账、榜单监视、共享基础设施、赛季知识库以其内部名为准），
   整体作为工作区对待，内部仓库不单独计入镜像清单。
 - 例外（2026-12-02）：`holtwood-systems/models/` 是 GGUF 模型共享目录（不入库），
   各仓 README 以 `../models/` 相对路径引用；`holtwood-genomics/minibwa` 是
