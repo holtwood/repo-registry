@@ -2,481 +2,597 @@
   "generated_by": "scripts/security_scorecard.py",
   "scope": "public, non-archived, non-fork, excluding .github",
   "repo_count": 47,
-  "missing_license": [
-    "holtwood/stars-db",
-    "holtwood/repos-db"
-  ],
+  "actionable_count": 39,
+  "missing_license": [],
   "missing": {
     "ci": [],
     "dependabot_alerts": [],
     "secret_scanning": [],
     "push_protection": [],
-    "branch_protection": [
-      "holtwood/awesome-cursorrules-zh",
-      "holtwood/imshane-site",
-      "holtwood/repo-registry",
-      "holtwood/ai-infra-serving-study-plan",
-      "holtwood/ai-infra-radar",
-      "holtwood/holtwood",
-      "holtwood/stars-index",
-      "holtwood/cmdc-statusline",
-      "holtwood/stars-db",
-      "holtwood/repos-db",
-      "holtwood/awesome-compression",
-      "holtwood-projects/shadow-note",
-      "holtwood-projects/graph-viewer",
-      "holtwood-projects/webgpu-sorting",
-      "holtwood-projects/bookmarks-manager",
-      "holtwood-projects/mind-gym",
-      "holtwood-projects/compress-kit",
-      "holtwood-projects/bitcal",
-      "holtwood-projects/cloud-bench",
-      "holtwood-projects/holtwood-projects.github.io",
-      "holtwood-projects/utop",
-      "holtwood-projects/yolo-toys",
-      "holtwood-projects/webrtc-signaling",
-      "holtwood-projects/webrtc-call",
-      "holtwood-projects/wb2api",
-      "holtwood-projects/nbody-gpu-sim",
-      "holtwood-projects/meta-human",
-      "holtwood-projects/gpu-spmv",
-      "holtwood-projects/dig-your-windows",
-      "holtwood-projects/chatroom",
-      "holtwood-projects/bookmarks-cleaner",
-      "holtwood-projects/cudaimg",
-      "holtwood-genomics/micos-2024",
-      "holtwood-genomics/fq-compressor-rust",
-      "holtwood-genomics/awesome-bioinfo-algorithms",
-      "holtwood-genomics/minibwa-rust",
-      "holtwood-genomics/wiki-bioinfo",
-      "holtwood-genomics/fastq-tools",
-      "holtwood-genomics/fq-compressor"
-    ]
+    "branch_compliant": []
   },
+  "exempt_unprotected": [
+    "holtwood/holtwood",
+    "holtwood/awesome-cursorrules-zh",
+    "holtwood/imshane-site",
+    "holtwood/stars-db",
+    "holtwood/repos-db",
+    "holtwood/awesome-compression",
+    "holtwood-projects/holtwood-projects.github.io",
+    "holtwood-genomics/awesome-bioinfo-algorithms"
+  ],
   "errors": [],
   "repos": [
     {
-      "repo": "holtwood/awesome-cursorrules-zh",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/imshane-site",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/repo-registry",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/ai-infra-serving-study-plan",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/ai-infra-radar",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
       "repo": "holtwood/holtwood",
+      "tier": "exempt",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood/stars-index",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/repo-registry",
+      "tier": "strict",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": [
+        "generated-consistency"
+      ]
+    },
+    {
+      "repo": "holtwood/awesome-cursorrules-zh",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/imshane-site",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/ai-infra-serving-study-plan",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/ai-infra-radar",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood/cmdc-statusline",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood/stars-db",
-      "license": "NOASSERTION",
+      "tier": "exempt",
+      "license": "missing",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood/repos-db",
-      "license": "NOASSERTION",
+      "tier": "exempt",
+      "license": "missing",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood/awesome-compression",
+      "tier": "exempt",
       "license": "CC0-1.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/cuflash",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/kvtier",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/tiny-llm",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/paged-serving",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/cpp-high-performance-guide",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/portfolio",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/cuda-foundations",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-systems/trifuse",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": true
-    },
-    {
-      "repo": "holtwood-projects/shadow-note",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/graph-viewer",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/webgpu-sorting",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/bookmarks-manager",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/mind-gym",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/compress-kit",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/bitcal",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/shadow-note",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/graph-viewer",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/webgpu-sorting",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/bookmarks-manager",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/mind-gym",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/compress-kit",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/cloud-bench",
+      "tier": "basic",
       "license": "Apache-2.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/holtwood-projects.github.io",
+      "tier": "exempt",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/utop",
+      "tier": "basic",
       "license": "Apache-2.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/yolo-toys",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/webrtc-signaling",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/webrtc-call",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/wb2api",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/nbody-gpu-sim",
+      "tier": "strict",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": [
+        "CUDA Compile + Core Tests (no GPU)",
+        "Format Check"
+      ]
     },
     {
       "repo": "holtwood-projects/meta-human",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/gpu-spmv",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/dig-your-windows",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/chatroom",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/bookmarks-cleaner",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-projects/cudaimg",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/micos-2024",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/fq-compressor-rust",
+      "tier": "basic",
       "license": "GPL-3.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/awesome-bioinfo-algorithms",
+      "tier": "exempt",
       "license": "CC0-1.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/minibwa-rust",
+      "tier": "strict",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": [
+        "Rust fmt, clippy, tests + C parity"
+      ]
     },
     {
       "repo": "holtwood-genomics/wiki-bioinfo",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/fastq-tools",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     },
     {
       "repo": "holtwood-genomics/fq-compressor",
+      "tier": "basic",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
     }
   ]
 }

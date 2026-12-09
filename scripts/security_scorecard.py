@@ -1,44 +1,37 @@
 #!/usr/bin/env python3
-"""公开仓安全治理 scorecard：输出 JSON 与 Markdown，不写业务仓。"""
-import json, subprocess, sys
+"""公开仓安全治理 scorecard：策略感知的审计报告；豁免不计入行动缺口。"""
+import json
 from pathlib import Path
-ACCOUNTS=['holtwood','holtwood-systems','holtwood-projects','holtwood-genomics']
-OUTJ=Path('data/security-scorecard.json'); OUTM=Path('catalog/security-scorecard.md')
-def gh(args):
- r=subprocess.run(['gh',*args],capture_output=True,text=True)
- return r
-def api(path, jq=None):
- a=['api',path]
- if jq:a += ['--jq',jq]
- r=gh(a)
- return None if r.returncode else r.stdout.strip()
-rows=[]; errors=[]
-for acct in ACCOUNTS:
- r=gh(['repo','list',acct,'--limit','200','--json','nameWithOwner,isFork,isArchived,visibility,defaultBranchRef'])
- if r.returncode: errors.append(acct); continue
- for x in json.loads(r.stdout):
-  full=x['nameWithOwner']
-  if x['visibility']!='PUBLIC' or x['isFork'] or x['isArchived'] or full.endswith('/.github'): continue
-  meta=api(f'repos/{full}','{license:.license.spdx_id,security:.security_and_analysis,branch:.default_branch}')
-  if meta is None: errors.append(full); continue
-  meta=json.loads(meta)
-  lic=(meta.get('license') or 'NOASSERTION') or 'missing'
-  sec=meta.get('security') or {}
-  def enabled(name):
-   return (sec.get(name) or {}).get('status')=='enabled'
-  branch=meta.get('branch') or 'main'
-  prot=api(f'repos/{full}/branches/{branch}/protection','.required_status_checks != null')
-  workflows=api(f'repos/{full}/actions/workflows','.total_count')
-  rows.append({'repo':full,'license':lic,'ci':(workflows or '0')!='0','dependabot_alerts':enabled('dependabot_security_updates') or enabled('vulnerability_alerts'),'secret_scanning':enabled('secret_scanning'),'push_protection':enabled('secret_scanning_push_protection'),'branch_protection':prot=='true'})
-missing={k:[r['repo'] for r in rows if not r[k]] for k in ['ci','dependabot_alerts','secret_scanning','push_protection','branch_protection']}
-missing_license=[r['repo'] for r in rows if r['license'] in ('missing','NOASSERTION')]
-data={'generated_by':'scripts/security_scorecard.py','scope':'public, non-archived, non-fork, excluding .github','repo_count':len(rows),'missing_license':missing_license,'missing':missing,'errors':errors,'repos':rows}
+from governance_policy import scoped_repos,tier,load_policy,gh_retry,ROOT
+OUTJ=ROOT/'data/security-scorecard.json';OUTM=ROOT/'catalog/security-scorecard.md';policy=load_policy()
+def api_json(path):
+ r=gh_retry(['api',path])
+ if r.returncode:return None
+ try:return json.loads(r.stdout)
+ except json.JSONDecodeError:return None
+rows=[];errors=[]
+for item in scoped_repos()[0]:
+ full,branch=item['repo'],item['branch'];meta=api_json(f'repos/{full}')
+ if meta is None:errors.append(full);continue
+ sec=meta.get('security_and_analysis') or {};enabled=lambda n:(sec.get(n) or {}).get('status')=='enabled'
+ # 分支保护接口瞬时 404/5xx 不应写成“未保护”；重试后仍失败记 error，不造假阴性。
+ pr=gh_retry(['api',f'repos/{full}/branches/{branch}/protection'],3)
+ protected=pr.returncode==0
+ prot=json.loads(pr.stdout) if protected else {}
+ actual_contexts=((prot.get('required_status_checks') or {}).get('contexts') or [])
+ want=policy['strict'].get(full,[])
+ t=tier(full,policy)
+ compliant=protected and (t!='strict' or (all(c in actual_contexts for c in want) and (prot.get('enforce_admins') or {}).get('enabled') is True))
+ rows.append({'repo':full,'tier':t,'license':(meta.get('license') or {}).get('spdx_id') or 'missing','ci':(api_json(f'repos/{full}/actions/workflows') or {}).get('total_count',0)>0,'dependabot_alerts':enabled('dependabot_security_updates'),'secret_scanning':enabled('secret_scanning'),'push_protection':enabled('secret_scanning_push_protection'),'branch_protection':protected,'branch_compliant':compliant,'required_contexts':actual_contexts})
+action=[r for r in rows if r['tier']!='exempt'];exempt=[r for r in rows if r['tier']=='exempt']
+missing={k:[r['repo'] for r in action if not r[k]] for k in ['ci','dependabot_alerts','secret_scanning','push_protection','branch_compliant']}
+missing_license=[r['repo'] for r in action if r['license'] in ('missing','NOASSERTION')]
+data={'generated_by':'scripts/security_scorecard.py','scope':'public, non-archived, non-fork, excluding .github','repo_count':len(rows),'actionable_count':len(action),'missing_license':missing_license,'missing':missing,'exempt_unprotected':[r['repo'] for r in exempt if not r['branch_protection']],'errors':errors,'repos':rows}
 OUTJ.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-lines=['# 公开仓安全治理 Scorecard\n','范围：公开、未归档、非 fork 仓；不含 `.github` 组织配置仓。\n',f'- 仓库数：{len(rows)}',f'- 缺 LICENSE：{len(missing_license)}',f'- 缺 CI：{len(missing["ci"])}',f'- 缺 Dependabot：{len(missing["dependabot_alerts"])}',f'- 缺 secret scanning：{len(missing["secret_scanning"])}',f'- 缺 push protection：{len(missing["push_protection"])}',f'- 缺分支保护：{len(missing["branch_protection"])}\n','## 缺口\n']
+lines=['# 公开仓安全治理 Scorecard\n','范围：公开、未归档、非 fork 仓；豁免仓不计入行动缺口。\n',f'- 仓库数：{len(rows)}（行动范围 {len(action)}，豁免 {len(exempt)}）',f'- 缺 LICENSE：{len(missing_license)}',f'- 缺 CI：{len(missing["ci"])}',f'- 缺 Dependabot security updates：{len(missing["dependabot_alerts"])}',f'- 缺 secret scanning：{len(missing["secret_scanning"])}',f'- 缺 push protection：{len(missing["push_protection"])}',f'- 分支保护不合规：{len(missing["branch_compliant"])}',f'- 豁免且未保护（风险接受）：{len(data["exempt_unprotected"])}\n','## 行动缺口\n']
 for k,vs in [('license',missing_license),*missing.items()]:
- lines.append(f'### {k}\n')
- lines += [f'- `{v}`' for v in vs] or ['- 无']
- lines.append('')
+ lines += [f'### {k}\n']+([f'- `{v}`' for v in vs] or ['- 无'])+['']
+lines += ['## 豁免且未保护\n']+([f'- `{v}`' for v in data['exempt_unprotected']] or ['- 无'])
 OUTM.write_text('\n'.join(lines)+'\n')
-print(f'scorecard repos={len(rows)} errors={len(errors)}')
-if errors: print('errors:',errors)
+print(f'scorecard repos={len(rows)} actionable={len(action)} errors={len(errors)}')
+if errors:print('errors:',errors)
