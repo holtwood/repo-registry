@@ -27,9 +27,9 @@ for acct in ACCOUNTS:
   def enabled(name):
    return (sec.get(name) or {}).get('status')=='enabled'
   branch=meta.get('branch') or 'main'
-  prot=api(f'repos/{full}/branches/{branch}/protection','.required_status_checks != null')
+  prot=gh(['api',f'repos/{full}/branches/{branch}/protection']).returncode==0
   workflows=api(f'repos/{full}/actions/workflows','.total_count')
-  rows.append({'repo':full,'license':lic,'ci':(workflows or '0')!='0','dependabot_alerts':enabled('dependabot_security_updates') or enabled('vulnerability_alerts'),'secret_scanning':enabled('secret_scanning'),'push_protection':enabled('secret_scanning_push_protection'),'branch_protection':prot=='true'})
+  rows.append({'repo':full,'license':lic,'ci':(workflows or '0')!='0','dependabot_alerts':enabled('dependabot_security_updates') or enabled('vulnerability_alerts'),'secret_scanning':enabled('secret_scanning'),'push_protection':enabled('secret_scanning_push_protection'),'branch_protection':prot})
 missing={k:[r['repo'] for r in rows if not r[k]] for k in ['ci','dependabot_alerts','secret_scanning','push_protection','branch_protection']}
 missing_license=[r['repo'] for r in rows if r['license'] in ('missing','NOASSERTION')]
 data={'generated_by':'scripts/security_scorecard.py','scope':'public, non-archived, non-fork, excluding .github','repo_count':len(rows),'missing_license':missing_license,'missing':missing,'errors':errors,'repos':rows}

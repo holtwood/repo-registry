@@ -1,8 +1,9 @@
 {
   "generated_by": "scripts/security_scorecard.py",
   "scope": "public, non-archived, non-fork, excluding .github",
-  "repo_count": 46,
+  "repo_count": 47,
   "missing_license": [
+    "holtwood/stars-db",
     "holtwood/repos-db"
   ],
   "missing": {
@@ -12,45 +13,17 @@
     "push_protection": [],
     "branch_protection": [
       "holtwood/holtwood",
-      "holtwood/stars-index",
       "holtwood/awesome-cursorrules-zh",
       "holtwood/imshane-site",
-      "holtwood/ai-infra-serving-study-plan",
-      "holtwood/ai-infra-radar",
-      "holtwood/cmdc-statusline",
+      "holtwood/stars-db",
       "holtwood/repos-db",
       "holtwood/awesome-compression",
-      "holtwood-projects/bitcal",
-      "holtwood-projects/shadow-note",
-      "holtwood-projects/graph-viewer",
-      "holtwood-projects/webgpu-sorting",
-      "holtwood-projects/bookmarks-manager",
-      "holtwood-projects/mind-gym",
-      "holtwood-projects/compress-kit",
-      "holtwood-projects/cloud-bench",
       "holtwood-projects/holtwood-projects.github.io",
-      "holtwood-projects/utop",
-      "holtwood-projects/yolo-toys",
-      "holtwood-projects/webrtc-signaling",
       "holtwood-projects/webrtc-call",
-      "holtwood-projects/wb2api",
-      "holtwood-projects/meta-human",
-      "holtwood-projects/gpu-spmv",
-      "holtwood-projects/dig-your-windows",
-      "holtwood-projects/chatroom",
-      "holtwood-projects/bookmarks-cleaner",
-      "holtwood-projects/cudaimg",
-      "holtwood-genomics/micos-2024",
-      "holtwood-genomics/fq-compressor-rust",
-      "holtwood-genomics/awesome-bioinfo-algorithms",
-      "holtwood-genomics/wiki-bioinfo",
-      "holtwood-genomics/fastq-tools",
-      "holtwood-genomics/fq-compressor"
+      "holtwood-genomics/awesome-bioinfo-algorithms"
     ]
   },
-  "errors": [
-    "holtwood/stars-db"
-  ],
+  "errors": [],
   "repos": [
     {
       "repo": "holtwood/holtwood",
@@ -68,7 +41,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood/repo-registry",
@@ -104,7 +77,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood/ai-infra-radar",
@@ -113,11 +86,20 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood/cmdc-statusline",
       "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true
+    },
+    {
+      "repo": "holtwood/stars-db",
+      "license": "NOASSERTION",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
@@ -221,7 +203,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/shadow-note",
@@ -230,7 +212,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/graph-viewer",
@@ -239,7 +221,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/webgpu-sorting",
@@ -248,7 +230,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/bookmarks-manager",
@@ -257,7 +239,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/mind-gym",
@@ -266,7 +248,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/compress-kit",
@@ -275,7 +257,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/cloud-bench",
@@ -284,7 +266,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/holtwood-projects.github.io",
@@ -302,7 +284,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/yolo-toys",
@@ -311,7 +293,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/webrtc-signaling",
@@ -320,7 +302,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/webrtc-call",
@@ -338,7 +320,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/nbody-gpu-sim",
@@ -356,7 +338,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/gpu-spmv",
@@ -365,7 +347,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/dig-your-windows",
@@ -374,7 +356,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/chatroom",
@@ -383,7 +365,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/bookmarks-cleaner",
@@ -392,7 +374,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/cudaimg",
@@ -401,7 +383,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/micos-2024",
@@ -410,7 +392,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/fq-compressor-rust",
@@ -419,7 +401,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/awesome-bioinfo-algorithms",
@@ -446,7 +428,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/fastq-tools",
@@ -455,7 +437,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/fq-compressor",
@@ -464,7 +446,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     }
   ]
 }
