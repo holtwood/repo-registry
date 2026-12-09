@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "exempt_display_or_legacy": [
+    "holtwood/holtwood",
+    "holtwood/imshane-site",
+    "holtwood/awesome-compression",
+    "holtwood/awesome-cursorrules-zh",
+    "holtwood/stars-db",
+    "holtwood/repos-db",
+    "holtwood-genomics/awesome-bioinfo-algorithms",
+    "holtwood-projects/holtwood-projects.github.io"
+  ],
+  "strict": {
+    "holtwood/repo-registry": ["generated-consistency"],
+    "holtwood-projects/nbody-gpu-sim": ["CUDA Compile + Core Tests (no GPU)", "Format Check"],
+    "holtwood-genomics/minibwa-rust": ["Rust fmt, clippy, tests + C parity"]
+  },
+  "notes": "strict=enforce_admins+required checks; ordinary=block force-push/delete; exempt=display/legacy low-risk accept"
+}

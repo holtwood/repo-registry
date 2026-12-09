@@ -1,9 +1,8 @@
 {
   "generated_by": "scripts/security_scorecard.py",
   "scope": "public, non-archived, non-fork, excluding .github",
-  "repo_count": 47,
+  "repo_count": 46,
   "missing_license": [
-    "holtwood/stars-db",
     "holtwood/repos-db"
   ],
   "missing": {
@@ -12,24 +11,22 @@
     "secret_scanning": [],
     "push_protection": [],
     "branch_protection": [
-      "holtwood/awesome-cursorrules-zh",
-      "holtwood/imshane-site",
-      "holtwood/repo-registry",
-      "holtwood/ai-infra-serving-study-plan",
-      "holtwood/ai-infra-radar",
       "holtwood/holtwood",
       "holtwood/stars-index",
+      "holtwood/awesome-cursorrules-zh",
+      "holtwood/imshane-site",
+      "holtwood/ai-infra-serving-study-plan",
+      "holtwood/ai-infra-radar",
       "holtwood/cmdc-statusline",
-      "holtwood/stars-db",
       "holtwood/repos-db",
       "holtwood/awesome-compression",
+      "holtwood-projects/bitcal",
       "holtwood-projects/shadow-note",
       "holtwood-projects/graph-viewer",
       "holtwood-projects/webgpu-sorting",
       "holtwood-projects/bookmarks-manager",
       "holtwood-projects/mind-gym",
       "holtwood-projects/compress-kit",
-      "holtwood-projects/bitcal",
       "holtwood-projects/cloud-bench",
       "holtwood-projects/holtwood-projects.github.io",
       "holtwood-projects/utop",
@@ -37,7 +34,6 @@
       "holtwood-projects/webrtc-signaling",
       "holtwood-projects/webrtc-call",
       "holtwood-projects/wb2api",
-      "holtwood-projects/nbody-gpu-sim",
       "holtwood-projects/meta-human",
       "holtwood-projects/gpu-spmv",
       "holtwood-projects/dig-your-windows",
@@ -47,14 +43,42 @@
       "holtwood-genomics/micos-2024",
       "holtwood-genomics/fq-compressor-rust",
       "holtwood-genomics/awesome-bioinfo-algorithms",
-      "holtwood-genomics/minibwa-rust",
       "holtwood-genomics/wiki-bioinfo",
       "holtwood-genomics/fastq-tools",
       "holtwood-genomics/fq-compressor"
     ]
   },
-  "errors": [],
+  "errors": [
+    "holtwood/stars-db"
+  ],
   "repos": [
+    {
+      "repo": "holtwood/holtwood",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false
+    },
+    {
+      "repo": "holtwood/stars-index",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false
+    },
+    {
+      "repo": "holtwood/repo-registry",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true
+    },
     {
       "repo": "holtwood/awesome-cursorrules-zh",
       "license": "MIT",
@@ -66,15 +90,6 @@
     },
     {
       "repo": "holtwood/imshane-site",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/repo-registry",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
@@ -101,35 +116,8 @@
       "branch_protection": false
     },
     {
-      "repo": "holtwood/holtwood",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/stars-index",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
       "repo": "holtwood/cmdc-statusline",
       "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood/stars-db",
-      "license": "NOASSERTION",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
@@ -227,6 +215,15 @@
       "branch_protection": true
     },
     {
+      "repo": "holtwood-projects/bitcal",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false
+    },
+    {
       "repo": "holtwood-projects/shadow-note",
       "license": "MIT",
       "ci": true,
@@ -273,15 +270,6 @@
     },
     {
       "repo": "holtwood-projects/compress-kit",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false
-    },
-    {
-      "repo": "holtwood-projects/bitcal",
       "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
@@ -359,7 +347,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-projects/meta-human",
@@ -449,7 +437,7 @@
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false
+      "branch_protection": true
     },
     {
       "repo": "holtwood-genomics/wiki-bioinfo",

@@ -6,6 +6,7 @@
 ## 2026-12-08
 
 ### Changed
+- 分支保护策略即代码落地：`data/branch-protection-policy.json` + `scripts/enforce_branch_protection.py`；31 个公开仓已启用保护，3 个严格仓带 required checks，8 个展示/遗产仓列入风险接受豁免。
 - 新增公开仓安全治理 scorecard：每周在公开仓免费 Actions 中汇总 LICENSE、CI、Dependabot、secret scanning、push protection 与分支保护缺口；不消耗私有仓额度。
 - 运行每周审计刷新 fork ahead/behind 与账号统计；`audited_at` 更新为 2026-12-08。
 - 安全 baseline 批量启用：47 个公开、未归档、非 fork 仓已开启 Dependabot vulnerability alerts、automated security fixes、secret scanning 与 push protection。
