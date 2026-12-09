@@ -1,21 +1,21 @@
 # 公开仓安全治理 Scorecard
 
-范围：公开、未归档、非 fork 仓；不含 `.github` 组织配置仓。
+范围：公开、未归档、非 fork 仓；豁免仓不计入行动缺口。
 
-- 仓库数：47
-- 缺 LICENSE：2
+- 仓库数：47（行动范围 39，豁免 8）
+- 缺 LICENSE：0
 - 缺 CI：0
-- 缺 Dependabot：0
+- 缺 Dependabot security updates：0
 - 缺 secret scanning：0
 - 缺 push protection：0
-- 缺分支保护：9
+- 分支保护不合规：0
+- 豁免且未保护（风险接受）：8
 
-## 缺口
+## 行动缺口
 
 ### license
 
-- `holtwood/stars-db`
-- `holtwood/repos-db`
+- 无
 
 ### ci
 
@@ -33,7 +33,11 @@
 
 - 无
 
-### branch_protection
+### branch_compliant
+
+- 无
+
+## 豁免且未保护
 
 - `holtwood/holtwood`
 - `holtwood/awesome-cursorrules-zh`
@@ -42,6 +46,4 @@
 - `holtwood/repos-db`
 - `holtwood/awesome-compression`
 - `holtwood-projects/holtwood-projects.github.io`
-- `holtwood-projects/webrtc-call`
 - `holtwood-genomics/awesome-bioinfo-algorithms`
-
