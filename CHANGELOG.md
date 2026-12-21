@@ -3,6 +3,14 @@
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
 
+## 2026-12-21
+
+### Changed
+- 跨账号整改：公开 fork `devinmonitor` 从 holtwood 转移到 holtwood-forks（ADR 第 1 条判据归位）；4 个私有仓按 ADR 改名决策执行（赛事前缀纠偏、全小写、serving 实验体系命名位消歧），确切名称按第 7 条不写入本文件，对照见 ADR 2026-12-21 决策条与私有对照仓。
+- 归档落地：`holtwood-genomics/bwa-rust` 补打归档标记（描述早已写明 superseded）；两个私有赛事仓与 arena.yaml 组状态收敛归档。
+- ADR §10 修订：cannjudge/flagos 容器条款废止，赛季仓以平铺克隆为正式镜像形态；本地碎片迁入 `~/github/_archive/`。
+- 运行审计刷新：devinmonitor 账号归属、fork ahead/behind 与账号统计；`audited_at` 更新为 2026-12-21。
+
 ## 2026-12-08
 
 ### Changed
