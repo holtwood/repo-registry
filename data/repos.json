@@ -1268,7 +1268,7 @@
     },
     {
       "name": "devinmonitor",
-      "account": "holtwood",
+      "account": "holtwood-forks",
       "visibility": "public",
       "property": "fork",
       "upstream": "garywhat/devinmonitor",
