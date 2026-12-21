@@ -9,7 +9,7 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 审计日期和总数以徽章为准；数据由 `scripts/audit.py` 刷新，口径见 [methodology.md](methodology.md)。
 
 <!-- AUTO:start badges -->
-![审计日期](https://img.shields.io/badge/审计-2026--12--08-4c9) ![仓库总数](https://img.shields.io/badge/仓库-168-4c9) ![公开](https://img.shields.io/badge/公开-93-blue) ![Fork](https://img.shields.io/badge/Fork-32-orange) ![竞赛](https://img.shields.io/badge/竞赛-3-blue) ![赛题](https://img.shields.io/badge/赛题-15-orange) ![文档站](https://img.shields.io/badge/文档站-docsify-8A2BE2)
+![审计日期](https://img.shields.io/badge/审计-2026--12--21-4c9) ![仓库总数](https://img.shields.io/badge/仓库-171-4c9) ![公开](https://img.shields.io/badge/公开-93-blue) ![Fork](https://img.shields.io/badge/Fork-32-orange) ![竞赛](https://img.shields.io/badge/竞赛-3-blue) ![赛题](https://img.shields.io/badge/赛题-15-orange) ![文档站](https://img.shields.io/badge/文档站-docsify-8A2BE2)
 <!-- AUTO:end badges -->
 
 ## 账号分工
@@ -78,7 +78,7 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 <!-- AUTO:start accounts -->
 | 账号 | 可见仓库 | 公开 | 私有 | Fork |
 |------|---------|------|------|------|
-| holtwood（个人身份 / 索引 / 私有实验） | 39 | 14 | 25 | 1 |
+| holtwood（个人身份 / 索引 / 私有实验） | 42 | 14 | 28 | 1 |
 | holtwood-systems（AI Infra / HPC 系统） | 14 | 9 | 5 | 0 |
 | holtwood-arena（比赛与 benchmark） | 46 | 6 | 40 | 0 |
 | holtwood-forks（上游研读） | 32 | 32 | 0 | 31 |
