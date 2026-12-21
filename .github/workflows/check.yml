@@ -19,5 +19,7 @@ jobs:
           python-version: '3.x'
       - name: Run generator tests
         run: python3 scripts/test_generate.py
+      - name: Run workspace-sync tests
+        run: python3 scripts/test_sync_workspace.py
       - name: Check generated files
         run: python3 -B scripts/generate.py --check

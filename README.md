@@ -134,6 +134,7 @@ CHANGELOG.md
 ```bash
 python3 scripts/generate.py          # 重新渲染表格
 python3 scripts/generate.py --check  # 校验生成结果与磁盘一致
+python3 scripts/sync_workspace.py    # 跨账号本地镜像体检与快进同步（--dry-run 先看）
 ```
 
 结构化字段由脚本刷新；分类、定位和迁移判断仍然需要人工维护。修改数据或模板后运行 `--check`。

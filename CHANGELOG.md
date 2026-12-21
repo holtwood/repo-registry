@@ -6,6 +6,10 @@
 ## 2026-12-21
 
 ### Changed
+- 归档规则细化：ADR §5 修订——维护模式本身不是归档信号，策展停止才是；`holtwood/hugo-blog`（自述 2022 年起停更）归档落地。
+- 生成器共享核心抽取：`scripts/registry_core.py` 成为占位符替换/表格/CHANGELOG 机制的唯一真源，`generate.py` 改为薄装配；渲染输出逐字节不变（`--check` 与全量渲染零 diff 验证）。私有对照仓 vendor 本文件并由其测试比对漂移。
+- 新增跨账号工作区同步工具 `scripts/sync_workspace.py`：对 6 个账号全部本地克隆并行 fetch、干净且仅落后的仓 `--ff-only`，报告脏仓/领先/分叉/碎片（arena 清单级同步仍由 arena.py 负责）；补 `test_sync_workspace.py` 与 CI 步骤。
+- 许可补齐：`holtwood/repos-db`、`holtwood/stars-db` 与 3 个组织 `.github` 仓补 MIT LICENSE（ADR 公开仓许可要求清零）。
 - 跨账号整改：公开 fork `devinmonitor` 从 holtwood 转移到 holtwood-forks（ADR 第 1 条判据归位）；4 个私有仓按 ADR 改名决策执行（赛事前缀纠偏、全小写、serving 实验体系命名位消歧），确切名称按第 7 条不写入本文件，对照见 ADR 2026-12-21 决策条与私有对照仓。
 - 归档落地：`holtwood-genomics/bwa-rust` 补打归档标记（描述早已写明 superseded）；两个私有赛事仓与 arena.yaml 组状态收敛归档。
 - ADR §10 修订：cannjudge/flagos 容器条款废止，赛季仓以平铺克隆为正式镜像形态；本地碎片迁入 `~/github/_archive/`。

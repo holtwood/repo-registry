@@ -15,6 +15,11 @@ import re
 import sys
 from pathlib import Path
 
+from registry_core import (
+    PLACEHOLDER_RE, dash, replace_in_text, replace_placeholders,
+    append_changelog as _core_append_changelog,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "repos.json"
 CONTESTS_JSON = ROOT / "data" / "contests.json"
@@ -23,27 +28,19 @@ README = ROOT / "README.md"
 SIDEBAR = ROOT / "_sidebar.md"
 CHANGELOG = ROOT / "CHANGELOG.md"
 
-PLACEHOLDER_RE = re.compile(
-    r"<!-- AUTO:start (\S+) -->.*?<!-- AUTO:end \1 -->", re.DOTALL)
-
-
 def load_contests():
     with open(CONTESTS_JSON, encoding="utf-8") as f:
         return json.load(f)
 
-
 def repo_link(r):
     return f"[{r['name']}](https://github.com/{r['account']}/{r['name']})"
-
 
 def upstream_link(r):
     up = r.get("upstream", "")
     return f"[{up}](https://github.com/{up})" if up else ""
 
-
 def ahead_behind(r):
     return f"{r.get('ahead', 0)}/{r.get('behind', 0)}"
-
 
 def note(slug, key=None):
     """返回 (repo -> str) 取值函数：字符串 notes 直接取，对象 notes 取指定 key。"""
@@ -53,7 +50,6 @@ def note(slug, key=None):
             return v.get(key, "") if key else ""
         return v if isinstance(v, str) else ""
     return _f
-
 
 CATEGORY_CONFIG = {
     "holtwood-owned": {
@@ -102,11 +98,9 @@ CATEGORY_CONFIG = {
 
 # 全手工分类（无占位符）：ai-infra、retired-and-migrated
 
-
 def load_data():
     with open(DATA, encoding="utf-8") as f:
         return json.load(f)
-
 
 def public_repos(data):
     """所有渲染路径的唯一入口：只返回公开仓库。
@@ -116,7 +110,6 @@ def public_repos(data):
     而不是每个分类各自实现，避免新增分类时漏掉。
     """
     return [r for r in data["repos"] if r.get("visibility") == "public"]
-
 
 def repos_for_slug(data, slug):
     """返回某分类（渲染 slug）对应的公开仓库列表。"""
@@ -133,10 +126,8 @@ def repos_for_slug(data, slug):
                 and r["account"] != "holtwood-genomics"]
     return [r for r in repos if base in r["categories"]]
 
-
 def render_row(repo, config):
     return "| " + " | ".join((col(repo) or "-") for col in config["cols"]) + " |"
-
 
 def render_table(repos, config):
     header = "| " + " | ".join(config["headers"]) + " |"
@@ -144,40 +135,9 @@ def render_table(repos, config):
     rows = "\n".join(render_row(r, config) for r in repos)
     return "\n".join([header, sep, rows])
 
-
-def replace_in_text(text, slug, table):
-    """在内存文本中替换 slug 占位符之间的内容；缺失占位符则报错退出。
-
-    只替换与 slug 同名的占位符对；文件中其他占位符对原样保留。
-    """
-    marker = f"<!-- AUTO:start {slug} -->"
-    if marker not in text or f"<!-- AUTO:end {slug} -->" not in text:
-        print(f"ERROR: 缺少占位符 {slug}", file=sys.stderr)
-        sys.exit(1)
-    def _repl(m):
-        if m.group(1) != slug:
-            return m.group(0)
-        return f"{marker}\n{table}\n<!-- AUTO:end {slug} -->"
-    new, n = PLACEHOLDER_RE.subn(_repl, text)
-    if n == 0:
-        print(f"ERROR: 占位符 {slug} 未匹配", file=sys.stderr)
-        sys.exit(1)
-    return new
-
-
-def replace_placeholders(path, slug, table):
-    """从磁盘读文件并替换 slug 占位符（供测试/单文件使用）。"""
-    return replace_in_text(Path(path).read_text(encoding="utf-8"), slug, table)
-
-
 # --- 竞赛与赛题（data/contests.json） ---
 # 只渲染公开可访问的信息；解题仓库为私有仓库，其名称与路径不进入本仓库输出。
 COMPETITIONS_FILE = "competitions.md"
-
-
-def dash(v):
-    """表格单元格取值：空值渲染为 '-'，非字符串（如 difficulty 整数）转字符串。"""
-    return "-" if v in (None, "") else str(v)
 
 
 def render_contest_meta(contests, contest):
@@ -196,7 +156,6 @@ def render_contest_meta(contests, contest):
     return "\n".join(["| 项 | 值 |", "|---|---|"] +
                      [f"| {k} | {v} |" for k, v in pairs])
 
-
 def render_contest_problems(contest):
     header = "| 题号 | 题目 | problem_id | 难度 |"
     sep = "|---|---|---|---|"
@@ -208,10 +167,8 @@ def render_contest_problems(contest):
             dash(p.get("seq")), title, pid, dash(p.get("difficulty"))]) + " |")
     return "\n".join([header, sep] + rows)
 
-
 def render_contest_section(contests, contest):
     return render_contest_meta(contests, contest) + "\n\n" + render_contest_problems(contest)
-
 
 def render_contest_overview(contests):
     """README 里的比赛概览表。"""
@@ -226,12 +183,10 @@ def render_contest_overview(contests):
             dash(c.get("status")), page]) + " |")
     return "\n".join([header, sep] + rows)
 
-
 def competitions_blocks(contests):
     """catalog/competitions.md 的 (slug, 内容) 列表，每场比赛一个占位符块。"""
     return [(f"contest-{c['key']}", render_contest_section(contests, c))
             for c in contests["contests"]]
-
 
 def render_accounts_table(data):
     header = "| 账号 | 可见仓库 | 公开 | 私有 | Fork |"
@@ -243,7 +198,6 @@ def render_accounts_table(data):
         label = f"{acct}（{note}）" if note else acct
         rows.append(f"| {label} | {total} | {info['public']} | {info['private']} | {info['forks']} |")
     return "\n".join([header, sep] + rows)
-
 
 def render_badges(data, contests):
     accts = data["accounts"]
@@ -264,14 +218,12 @@ def render_badges(data, contests):
     ]
     return " ".join(badges)
 
-
 # --- 精选区（README 顶部"主要开发项目"） ---
 FEATURED_EXCLUDE = {"repo-registry", ".github", "holtwood"}
 FEATURED_LIMIT = 10
 RESUME_ORDER = {"高": 0, "中": 1, "低": 2, "": 3}
 AI_ORDER = {"高": 0, "中": 1, "低": 2, "无": 3, "": 4}
 PRIORITY_ORDER = {"P0": 0, "P1": 1, "P2": 2, "P3": 3, "无": 4, "": 4}
-
 
 def featured_tagline(r):
     """精选区定位文本：org-project 取 original-projects.position，original 取 holtwood-owned notes。"""
@@ -286,7 +238,6 @@ def featured_tagline(r):
         if isinstance(v, str) and v:
             return v
     return ""
-
 
 def is_featured(r):
     """主要开发项目入选规则：original（简历高/中）或 org-project（P0 且个人主导）。"""
@@ -305,7 +256,6 @@ def is_featured(r):
         return not contributors or "holtwood" in contributors
     return False
 
-
 def featured_sort_key(r):
     """排序键：holtwood-systems P0（简历主线）→ 其他 org P0 → holtwood 原创；字段序 + 名称兜底。"""
     if r["property"] == "org-project":
@@ -318,7 +268,6 @@ def featured_sort_key(r):
             AI_ORDER.get(r.get("ai_relevance", ""), 4),
             r["account"], r["name"])
 
-
 FEATURED_CONFIG = {
     "title": "主要开发项目精选",
     "headers": ["项目", "语言", "归属", "定位"],
@@ -326,13 +275,11 @@ FEATURED_CONFIG = {
              lambda r: r.get("account", ""), featured_tagline],
 }
 
-
 def render_featured(data):
     """渲染 README 顶部"主要开发项目"精选表格。"""
     repos = [r for r in data["repos"] if is_featured(r)]
     repos.sort(key=featured_sort_key)
     return render_table(repos[:FEATURED_LIMIT], FEATURED_CONFIG)
-
 
 def readme_sections(data, contests):
     """README 占位符 slug -> 表格，供 main()/check() 共用，避免两条路径发散。"""
@@ -340,7 +287,6 @@ def readme_sections(data, contests):
             ("accounts", render_accounts_table(data)),
             ("badges", render_badges(data, contests)),
             ("competitions-index", render_contest_overview(contests))]
-
 
 # sidebar 显示标题与各文件 H1 一致
 SIDEBAR_TITLES = {
@@ -354,7 +300,6 @@ SIDEBAR_TITLES = {
     "tools-and-unrelated": "工具类与非 AI Infra 项目",
     "retired-and-migrated": "已撤销/已迁移仓库与失效链接",
 }
-
 
 def render_sidebar(data):
     lines = ["- [🏠 首页](README.md)", "", "- **catalog**"]
@@ -371,19 +316,6 @@ def render_sidebar(data):
     lines += ["", "- [📋 审计方法](methodology.md)"]
     return "\n".join(lines)
 
-
-def append_changelog(message):
-    text = CHANGELOG.read_text(encoding="utf-8")
-    anchor = "### Changed\n"
-    idx = text.find(anchor)
-    if idx == -1:
-        print(f"ERROR: CHANGELOG 缺少 '{anchor.strip()}' 段落", file=sys.stderr)
-        sys.exit(1)
-    insert_at = idx + len(anchor)
-    new = text[:insert_at] + f"- {message}\n" + text[insert_at:]
-    CHANGELOG.write_text(new, encoding="utf-8")
-
-
 def catalog_slugs_by_file():
     """按文件名分组渲染 slug：catalog/original-projects.md 对应两个 slug。"""
     grouped = {}
@@ -391,7 +323,6 @@ def catalog_slugs_by_file():
         fn = f"{slug.replace('-genomics', '')}.md"
         grouped.setdefault(fn, []).append(slug)
     return grouped
-
 
 def check(root=ROOT):
     """渲染到内存并与磁盘比对；返回差异文件列表（无差异为 []）。"""
@@ -433,6 +364,9 @@ def check(root=ROOT):
 
     return diffs
 
+def append_changelog(message):
+    """薄包装:核心实现按路径参数化,本仓固定写入根 CHANGELOG。"""
+    _core_append_changelog(CHANGELOG, message)
 
 def main():
     ap = argparse.ArgumentParser()
@@ -490,7 +424,6 @@ def main():
     if args.changelog:
         append_changelog(args.changelog)
         print("changelog appended")
-
 
 if __name__ == "__main__":
     main()
