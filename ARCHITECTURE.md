@@ -95,6 +95,29 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
 `holtwood.github.io/repos-db/`、`/stars-db/` 指向新站点；新地址为
 `holtwood.github.io/repo-registry/`、`/stars-index/`。跳转仓不含业务数据，索引与数据只在新仓维护。
 
+### 2026-12-21 整改决策：fork 归位、大小写与赛事前缀纠偏、归档落地
+
+按第 2/5/6 条集中整改。涉及私有仓的确切名称按第 7 条不写入本文件，完整对照见
+`holtwood-arena/arena-index` changelog 2026-12-21 篇与私有对照仓；本批均无 Pages 影响，
+GitHub 自动保留旧名 301。
+
+- **转移**：`holtwood/devinmonitor` → `holtwood-forks/devinmonitor`（公开 fork 归位第 1 条判据；
+  本地 remote 规范为 origin=fork、upstream=上游）。
+  `holtwood/lsix`（fork）因 2025-07 JetBrains DMCA 被 GitHub 封锁（HTTP 451），无法转移或修改，暂留置。
+- **改名**（4 个私有仓，类别描述）：
+  - 两个 GitCode 昇腾推理赛仓：脱离 `cann-2026-` 赛季前缀，改用 gitcode 赛事前缀并落实全小写
+    （占用赛季前缀属家族归属错误）；
+  - 一个 CANN 赛后研究仓：仅改全小写；
+  - systems 一个历届赛题可复现学习仓：与 `<vendor>-llm-infra-lab` serving 实验体系消歧
+    （该命名位留给 serving 实验体系，学习仓改用 `-repro` 类后缀）；
+  - holtwood 一个 CANN 贡献运营仓：原名无信息量且 `cann-` 前缀易被读成 arena 家族，改含义明确的名。
+- **归档落地**：`holtwood-genomics/bwa-rust`（公开；描述早已写 superseded by minibwa-rust，补打标记）；
+  另有两个私有赛事仓复盘与终局 manifest 均已入库，归档与 `arena.yaml` 组状态收敛。
+- **本地镜像**：`cannjudge/`、`flagos/` 容器条款废止（见 §10）；`~/github/_archive/` 接收
+  huawei-af tar.gz×3、版本化前工作区 `cann-race/`、改名前旧目录
+  `huawei-autofocus-peak-search-pre-rename`（内含未提交的公众号系列草稿，
+  内容已由内容工作区的对应系列承接）；删除两个验证纯净的冗余克隆（零未提交、零未推送）。
+
 ## 7. 可见性与索引
 
 - 私有仓库的名称与描述不进入公开文档，只进入公开统计数字。
@@ -150,11 +173,10 @@ Pages 影响已处理：GitHub 只对仓库链接做 301，**project site URL �
 - 例外（2026-12-07）：账号目录根的 `AGENTS.md`、`CLAUDE.md` 与 `.agents/skills/` 同样是 `arena.py link` 生成的软链入口，
   正文与技能源码在该组织的索引仓维护；在镜像根开启的代理会话由此读到组织规则与组织级 skill。
   它们不进版本库，删掉后重跑 `link` 即可重建。
-- 例外：`holtwood-arena/flagos/` 是 FlagOS 系列的内部分组容器，具体仓库与路径由
-  `arena-index/arena.yaml` 的 `local_dir` 定义；账号目录下不再平铺 `flagos-s2-*`。
-- 例外（2026-12-02）：`holtwood-arena/cannjudge/` 是 CANN 赛季的机级自含工作区
-  （lane 目录及内部台账、榜单监视、共享基础设施、赛季知识库以其内部名为准），
-  整体作为工作区对待，内部仓库不单独计入镜像清单。
+- 赛季工作区形态（2026-12-21 修订）：CANN 2026 赛季结束后，`cannjudge/` 机级工作区与
+  `flagos/` 分组容器已解散，赛季仓以**平铺克隆**为正式镜像形态；`arena.yaml` 不再登记
+  `local_dir`。语义分组由 `arena.yaml` 的 groups 与 `arena.py link` 生成的 `groups/` 软链视图
+  承担，物理布局保持平铺。未来赛季若重建机级工作区，再按需恢复 `local_dir` 登记。
 - 例外（2026-12-02）：`holtwood-systems/models/` 是 GGUF 模型共享目录（不入库），
   各仓 README 以 `../models/` 相对路径引用；`holtwood-genomics/minibwa` 是
   minibwa-rust pin 住的 C 参考副本（无 origin，故意不建仓）。
