@@ -9,7 +9,7 @@
 <!-- AUTO:start forks-and-translations -->
 | Fork | 上游 | ahead/behind | 主语言 | AI Infra 优先级 | 学习价值与建议阅读范围 |
 |---|---|---|---|---|---|
-| [JadeAI](https://github.com/holtwood-forks/JadeAI) | [LingyiChen-AI/JadeAI](https://github.com/LingyiChen-AI/JadeAI) | 183/0 | TypeScript | 无 | AI 简历/求职工作台 fork；上游 LingyiChen-AI/JadeAI |
+| [JadeAI](https://github.com/holtwood-forks/JadeAI) | [LingyiChen-AI/JadeAI](https://github.com/LingyiChen-AI/JadeAI) | 183/0 | TypeScript | 无 | AI 简历/求职工作台 fork;上游 LingyiChen-AI/JadeAI。维护型衍生:桌面端/SEO/安全加固,补丁分支 security/share-hardening 已向上游提 PR(#103) |
 | [cuda-samples](https://github.com/holtwood-forks/cuda-samples) | [NVIDIA/cuda-samples](https://github.com/NVIDIA/cuda-samples) | 26/2 | C++ | P1 | CUDA 特性官方示例；只跑 0_Introduction、2_Concepts_and_Techniques、矩阵乘法相关样例 |
 | [SGEMM_CUDA](https://github.com/holtwood-forks/SGEMM_CUDA) | [siboehm/SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA) | 2/0 | CUDA | P1 | SGEMM 优化阶梯（naive→WMMA）经典教程，已中文化 |
 | [cuda-course](https://github.com/holtwood-forks/cuda-course) | [Infatoshi/cuda-course](https://github.com/Infatoshi/cuda-course) | 2/0 | CUDA | P1 | CUDA 入门课程，与 cuda-samples 互补，选其一 |
@@ -41,7 +41,7 @@
 | [massCode](https://github.com/holtwood-forks/massCode) | [massCodeIO/massCode](https://github.com/massCodeIO/massCode) | 0/125 | TypeScript | 无 | 开发者工作区（代码片段/笔记/HTTP 请求）；自用 fork |
 | [patch-devin](https://github.com/holtwood-forks/patch-devin) | [a0yark/patch-devin](https://github.com/a0yark/patch-devin) | 0/0 | Python | 无 | Devin CLI 系统提示词补丁工具；自用 fork |
 | [web_search_devin](https://github.com/holtwood-forks/web_search_devin) | [mimimaster/windsurf-search-mcp](https://github.com/mimimaster/windsurf-search-mcp) | 2/0 | JavaScript | 无 | Devin 服务端 Web 搜索 MCP 服务器；自用 fork |
-| [devinmonitor](https://github.com/holtwood/devinmonitor) | [garywhat/devinmonitor](https://github.com/garywhat/devinmonitor) | 0/0 | Go | 无 | Devin CLI 的 Token 与成本监控 TUI；自用 fork |
+| [devinmonitor](https://github.com/holtwood-forks/devinmonitor) | [garywhat/devinmonitor](https://github.com/garywhat/devinmonitor) | 0/0 | Go | 无 | Devin CLI 的 Token 与成本监控 TUI；自用 fork |
 <!-- AUTO:end forks-and-translations -->
 
 ## 阅读建议

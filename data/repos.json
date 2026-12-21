@@ -238,7 +238,7 @@
         "forks-and-translations"
       ],
       "notes": {
-        "forks-and-translations": "AI 简历/求职工作台 fork；上游 LingyiChen-AI/JadeAI"
+        "forks-and-translations": "AI 简历/求职工作台 fork;上游 LingyiChen-AI/JadeAI。维护型衍生:桌面端/SEO/安全加固,补丁分支 security/share-hardening 已向上游提 PR(#103)"
       },
       "links_ok": true,
       "upstream": "LingyiChen-AI/JadeAI",
@@ -1268,7 +1268,7 @@
     },
     {
       "name": "devinmonitor",
-      "account": "holtwood",
+      "account": "holtwood-forks",
       "visibility": "public",
       "property": "fork",
       "upstream": "garywhat/devinmonitor",
