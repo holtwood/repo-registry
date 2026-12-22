@@ -1,8 +1,8 @@
 {
   "generated_by": "scripts/security_scorecard.py",
   "scope": "public, non-archived, non-fork, excluding .github",
-  "repo_count": 47,
-  "actionable_count": 39,
+  "repo_count": 49,
+  "actionable_count": 41,
   "missing_license": [],
   "missing": {
     "ci": [],
@@ -13,40 +13,16 @@
   },
   "exempt_unprotected": [
     "holtwood/holtwood",
-    "holtwood/awesome-cursorrules-zh",
-    "holtwood/imshane-site",
     "holtwood/stars-db",
     "holtwood/repos-db",
+    "holtwood/imshane-site",
     "holtwood/awesome-compression",
+    "holtwood/awesome-cursorrules-zh",
     "holtwood-projects/holtwood-projects.github.io",
     "holtwood-genomics/awesome-bioinfo-algorithms"
   ],
   "errors": [],
   "repos": [
-    {
-      "repo": "holtwood/holtwood",
-      "tier": "exempt",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood/stars-index",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
     {
       "repo": "holtwood/repo-registry",
       "tier": "strict",
@@ -62,7 +38,43 @@
       ]
     },
     {
-      "repo": "holtwood/awesome-cursorrules-zh",
+      "repo": "holtwood/stars-index",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/holtwood",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/stars-db",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/repos-db",
       "tier": "exempt",
       "license": "MIT",
       "ci": true,
@@ -75,6 +87,42 @@
     },
     {
       "repo": "holtwood/imshane-site",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/cmdc-statusline",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/awesome-compression",
+      "tier": "exempt",
+      "license": "CC0-1.0",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood/awesome-cursorrules-zh",
       "tier": "exempt",
       "license": "MIT",
       "ci": true,
@@ -110,79 +158,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood/cmdc-statusline",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood/stars-db",
-      "tier": "exempt",
-      "license": "missing",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood/repos-db",
-      "tier": "exempt",
-      "license": "missing",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood/awesome-compression",
-      "tier": "exempt",
-      "license": "CC0-1.0",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-systems/cuflash",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-systems/kvtier",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-systems/tiny-llm",
+      "repo": "holtwood-systems/portfolio",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -195,30 +171,6 @@
     },
     {
       "repo": "holtwood-systems/paged-serving",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-systems/cpp-high-performance-guide",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-systems/portfolio",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -254,7 +206,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/bitcal",
+      "repo": "holtwood-systems/cuflash",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -266,7 +218,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/shadow-note",
+      "repo": "holtwood-systems/tiny-llm",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -278,7 +230,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/graph-viewer",
+      "repo": "holtwood-systems/tptax",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -290,7 +242,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/webgpu-sorting",
+      "repo": "holtwood-systems/kvtier",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -302,7 +254,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/bookmarks-manager",
+      "repo": "holtwood-systems/cpp-high-performance-guide",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -326,6 +278,66 @@
       "required_contexts": []
     },
     {
+      "repo": "holtwood-projects/shadow-note",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/bookmarks-manager",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/chatroom",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/meta-human",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/webgpu-sorting",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
       "repo": "holtwood-projects/compress-kit",
       "tier": "basic",
       "license": "MIT",
@@ -338,43 +350,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/cloud-bench",
-      "tier": "basic",
-      "license": "Apache-2.0",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-projects/holtwood-projects.github.io",
-      "tier": "exempt",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-projects/utop",
-      "tier": "basic",
-      "license": "Apache-2.0",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-projects/yolo-toys",
+      "repo": "holtwood-projects/graph-viewer",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -384,9 +360,60 @@
       "branch_protection": true,
       "branch_compliant": true,
       "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/nbody-gpu-sim",
+      "tier": "strict",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": [
+        "CUDA Compile + Core Tests (no GPU)",
+        "Format Check"
+      ]
     },
     {
       "repo": "holtwood-projects/webrtc-signaling",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/cudaimg",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/chat-stash",
+      "tier": "basic",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/bookmarks-cleaner",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -422,22 +449,31 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/nbody-gpu-sim",
-      "tier": "strict",
-      "license": "MIT",
+      "repo": "holtwood-projects/utop",
+      "tier": "basic",
+      "license": "Apache-2.0",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
       "branch_protection": true,
       "branch_compliant": true,
-      "required_contexts": [
-        "CUDA Compile + Core Tests (no GPU)",
-        "Format Check"
-      ]
+      "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/meta-human",
+      "repo": "holtwood-projects/holtwood-projects.github.io",
+      "tier": "exempt",
+      "license": "MIT",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/gpu-spmv",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -449,7 +485,19 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/gpu-spmv",
+      "repo": "holtwood-projects/cloud-bench",
+      "tier": "basic",
+      "license": "Apache-2.0",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": true,
+      "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-projects/bitcal",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -473,7 +521,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/chatroom",
+      "repo": "holtwood-projects/yolo-toys",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -485,19 +533,7 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-projects/bookmarks-cleaner",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-projects/cudaimg",
+      "repo": "holtwood-genomics/fastq-tools",
       "tier": "basic",
       "license": "MIT",
       "ci": true,
@@ -533,15 +569,15 @@
       "required_contexts": []
     },
     {
-      "repo": "holtwood-genomics/awesome-bioinfo-algorithms",
-      "tier": "exempt",
-      "license": "CC0-1.0",
+      "repo": "holtwood-genomics/wiki-bioinfo",
+      "tier": "basic",
+      "license": "MIT",
       "ci": true,
       "dependabot_alerts": true,
       "secret_scanning": true,
       "push_protection": true,
-      "branch_protection": false,
-      "branch_compliant": false,
+      "branch_protection": true,
+      "branch_compliant": true,
       "required_contexts": []
     },
     {
@@ -559,30 +595,6 @@
       ]
     },
     {
-      "repo": "holtwood-genomics/wiki-bioinfo",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
-      "repo": "holtwood-genomics/fastq-tools",
-      "tier": "basic",
-      "license": "MIT",
-      "ci": true,
-      "dependabot_alerts": true,
-      "secret_scanning": true,
-      "push_protection": true,
-      "branch_protection": true,
-      "branch_compliant": true,
-      "required_contexts": []
-    },
-    {
       "repo": "holtwood-genomics/fq-compressor",
       "tier": "basic",
       "license": "MIT",
@@ -592,6 +604,18 @@
       "push_protection": true,
       "branch_protection": true,
       "branch_compliant": true,
+      "required_contexts": []
+    },
+    {
+      "repo": "holtwood-genomics/awesome-bioinfo-algorithms",
+      "tier": "exempt",
+      "license": "CC0-1.0",
+      "ci": true,
+      "dependabot_alerts": true,
+      "secret_scanning": true,
+      "push_protection": true,
+      "branch_protection": false,
+      "branch_compliant": false,
       "required_contexts": []
     }
   ]

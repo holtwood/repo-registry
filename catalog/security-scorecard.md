@@ -2,7 +2,7 @@
 
 范围：公开、未归档、非 fork 仓；豁免仓不计入行动缺口。
 
-- 仓库数：47（行动范围 39，豁免 8）
+- 仓库数：49（行动范围 41，豁免 8）
 - 缺 LICENSE：0
 - 缺 CI：0
 - 缺 Dependabot security updates：0
@@ -40,10 +40,10 @@
 ## 豁免且未保护
 
 - `holtwood/holtwood`
-- `holtwood/awesome-cursorrules-zh`
-- `holtwood/imshane-site`
 - `holtwood/stars-db`
 - `holtwood/repos-db`
+- `holtwood/imshane-site`
 - `holtwood/awesome-compression`
+- `holtwood/awesome-cursorrules-zh`
 - `holtwood-projects/holtwood-projects.github.io`
 - `holtwood-genomics/awesome-bioinfo-algorithms`
