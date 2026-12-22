@@ -6,6 +6,7 @@
 ## 2026-12-21
 
 ### Changed
+- ADR 判据措辞对齐：projects 组织定性由「已停止推进」扩为「小型产品、学习实验与已停止推进」（对照学习对类仓仍在演化的事实归位）；一个已被取代的私有求职准备仓按 §5 补归档（描述早已写明取代关系，仅缺归档标记）。
 - 归档规则细化：ADR §5 修订——维护模式本身不是归档信号，策展停止才是；`holtwood/hugo-blog`（自述 2022 年起停更）归档落地。
 - 生成器共享核心抽取：`scripts/registry_core.py` 成为占位符替换/表格/CHANGELOG 机制的唯一真源，`generate.py` 改为薄装配；渲染输出逐字节不变（`--check` 与全量渲染零 diff 验证）。私有对照仓 vendor 本文件并由其测试比对漂移。
 - 新增跨账号工作区同步工具 `scripts/sync_workspace.py`：对 6 个账号全部本地克隆并行 fetch、干净且仅落后的仓 `--ff-only`，报告脏仓/领先/分叉/碎片（arena 清单级同步仍由 arena.py 负责）；补 `test_sync_workspace.py` 与 CI 步骤。
