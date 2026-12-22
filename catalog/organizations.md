@@ -32,6 +32,7 @@
 | [paged-serving](https://github.com/holtwood-systems/paged-serving) | Rust | MIT | holtwood | L4：PagedAttention 分页 KV + Continuous Batching 控制面 |
 | [.github](https://github.com/holtwood-systems/.github) | - | - | - | 组织级配置 |
 | [kvtier](https://github.com/holtwood-systems/kvtier) | Python | - | holtwood | 主动研究：SGLang HiCache / vLLM KV offloading 的分层复现 |
+| [tptax](https://github.com/holtwood-systems/tptax) | Python | MIT | holtwood | 主动研究：昇腾 HCCL 通信成本两区制模型 + serving 副本/TP 决策框架（可重跑微基准） |
 <!-- AUTO:end organizations -->
 
 逐仓定位与简历用法见 [original-projects.md](original-projects.md)；性能数字的硬件/版本/命令

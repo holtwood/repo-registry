@@ -1,1447 +1,1474 @@
 {
-  "audited_at": "2026-12-21",
-  "accounts": {
-    "holtwood": {
-      "public": 13,
-      "private": 28,
-      "forks": 0,
-      "note": "个人身份 / 索引 / 私有实验"
-    },
-    "holtwood-systems": {
-      "public": 9,
-      "private": 5,
-      "forks": 0,
-      "note": "AI Infra / HPC 系统"
-    },
-    "holtwood-arena": {
-      "public": 6,
-      "private": 40,
-      "forks": 0,
-      "note": "比赛与 benchmark"
-    },
-    "holtwood-forks": {
-      "public": 33,
-      "private": 0,
-      "forks": 32,
-      "note": "上游研读"
-    },
-    "holtwood-projects": {
-      "public": 23,
-      "private": 1,
-      "forks": 0,
-      "note": "历史应用与工具 · 维护模式"
-    },
-    "holtwood-genomics": {
-      "public": 9,
-      "private": 4,
-      "forks": 0,
-      "note": "生信旧主线 · 维护模式"
-    }
+ "audited_at": "2026-12-22",
+ "accounts": {
+  "holtwood": {
+   "public": 13,
+   "private": 28,
+   "forks": 0,
+   "note": "个人身份 / 索引 / 私有实验"
   },
-  "repos": [
-    {
-      "name": "repo-registry",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "Markdown",
-      "domain": "仓库导航",
-      "ai_relevance": "中",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "本仓库：全部仓库盘点与 deep-dives"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "repos-db",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "meta",
-      "language": "HTML",
-      "domain": "重定向",
-      "ai_relevance": "低",
-      "resume_level": "低",
-      "categories": [],
-      "notes": {
-        "repo-registry": "旧名 Pages 跳转仓，仅保留 /repos-db/ 子路径跳转"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "stars-index",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "Python",
-      "domain": "资源索引",
-      "ai_relevance": "低",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "holtwood-owned": "1300+ Star 项目分类索引",
-        "tools-and-unrelated": "1300+ Star 项目分类索引（本 Hub 不复制其内容）"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "stars-db",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "meta",
-      "language": "HTML",
-      "domain": "重定向",
-      "ai_relevance": "低",
-      "resume_level": "低",
-      "categories": [],
-      "notes": {
-        "stars-index": "旧名 Pages 跳转仓，仅保留 /stars-db/ 子路径跳转"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cpp-high-performance-guide",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "original",
-      "language": "C++",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "domain": "性能工程",
-      "ai_relevance": "中",
-      "resume_level": "中",
-      "categories": [
-        "organizations",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "hpc-and-transferable": {
-          "signal": "C++20 性能工程、SIMD、内存优化、基准测试",
-          "usage": "辅助；内容可作面试复习材料"
-        },
-        "organizations": "可运行的 C++20 性能工程指南：示例、基准、VitePress 文档站"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "bitcal",
-      "account": "holtwood-projects",
-      "visibility": "public",
-      "property": "original",
-      "language": "C++",
-      "domain": "位运算练习",
-      "ai_relevance": "低",
-      "resume_level": "低",
-      "categories": [
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "hpc-and-transferable": {
-          "signal": "C++23、AVX2 位运算",
-          "usage": "低优先级"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "tensortonic-solutions",
-      "account": "holtwood-arena",
-      "visibility": "public",
-      "property": "original",
-      "language": "Python",
-      "domain": "练习解答",
-      "ai_relevance": "中",
-      "resume_level": "低",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "TensorTonic 题解记录：按题整理的可运行解答",
-          "resume": "低（练习记录，不作作品集主线）"
-        }
-      },
-      "links_ok": true,
-      "license": "MIT"
-    },
-    {
-      "name": "awesome-cursorrules-zh",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "JavaScript",
-      "domain": "工具资源",
-      "ai_relevance": "无",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "holtwood-owned": "Cursor 规则中文精选（AI 翻译/整理性质）",
-        "tools-and-unrelated": "Cursor 规则中文精选（AI 翻译/整理性质）"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "hugo-blog",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "CSS",
-      "domain": "博客",
-      "ai_relevance": "无",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "holtwood-owned": "个人博客站点",
-        "tools-and-unrelated": "个人博客"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "holtwood",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "Markdown",
-      "domain": "个人主页",
-      "ai_relevance": "低",
-      "resume_level": "中",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "Profile 展示页"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "JadeAI",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "language": "TypeScript",
-      "domain": "求职工具",
-      "ai_relevance": "高",
-      "resume_level": "中",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "AI 简历/求职工作台 fork;上游 LingyiChen-AI/JadeAI。维护型衍生:桌面端/SEO/安全加固,补丁分支 security/share-hardening 已向上游提 PR(#103)"
-      },
-      "links_ok": true,
-      "upstream": "LingyiChen-AI/JadeAI",
-      "priority": "无",
-      "ahead": 183,
-      "behind": 0
-    },
-    {
-      "name": "cuda-samples",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "NVIDIA/cuda-samples",
-      "ahead": 26,
-      "behind": 2,
-      "language": "C++",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "CUDA 特性官方示例；只跑 0_Introduction、2_Concepts_and_Techniques、矩阵乘法相关样例"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "SGEMM_CUDA",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "siboehm/SGEMM_CUDA",
-      "ahead": 2,
-      "behind": 0,
-      "language": "CUDA",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "SGEMM 优化阶梯（naive→WMMA）经典教程，已中文化"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cuda-course",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "Infatoshi/cuda-course",
-      "ahead": 2,
-      "behind": 0,
-      "language": "CUDA",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "CUDA 入门课程，与 cuda-samples 互补，选其一"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "Triton-Puzzles",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "gpu-mode/Triton-Puzzles",
-      "ahead": 2,
-      "behind": 0,
-      "language": "Notebook",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Triton 动手练习，第 4 周配合使用"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "extension-cpp",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "pytorch/extension-cpp",
-      "ahead": 5,
-      "behind": 2,
-      "language": "Python",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "PyTorch C++ 扩展官方模板"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "nano-vllm",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "GeeeekExplorer/nano-vllm",
-      "ahead": 3,
-      "behind": 0,
-      "language": "Python",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "极简 vLLM 复现，理解 PagedAttention 最短路径"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "mini-sglang",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "sgl-project/mini-sglang",
-      "ahead": 6,
-      "behind": 0,
-      "language": "Python",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "紧凑版 SGLang，理解 serving 主循环"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "flash-attention",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "Dao-AILab/flash-attention",
-      "ahead": 2,
-      "behind": 157,
-      "language": "Python/CUDA",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "只读 core 目录 FlashAttention 前向实现"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "flashinfer",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "flashinfer-ai/flashinfer",
-      "ahead": 8,
-      "behind": 4084,
-      "language": "Python/CUDA",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Kernel 库，对照 triton-fused-ops 的 API 设计"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "vllm",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "vllm-project/vllm",
-      "ahead": 14,
-      "behind": 8504,
-      "language": "Python",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "只读 core scheduler、block manager、worker 主链路"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "sglang",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "sgl-project/sglang",
-      "ahead": 12,
-      "behind": 9390,
-      "language": "Python",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "只读 scheduler 与 router"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "TensorRT-LLM",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "NVIDIA/TensorRT-LLM",
-      "ahead": 1,
-      "behind": 4199,
-      "language": "Python/C++",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "只读 attention/quantization 文档与 benchmark 目录"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "triton",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "triton-lang/triton",
-      "ahead": 0,
-      "behind": 989,
-      "language": "MLIR",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "只读 python/triton 语言前端与 tutorial"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "tvm",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "apache/tvm",
-      "ahead": 1,
-      "behind": 466,
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "仅投 ML Compiler 岗时读 tensor expression 与 TE 调度"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "LightLLM",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "ModelTC/LightLLM",
-      "ahead": 12,
-      "behind": 217,
-      "language": "Python",
-      "priority": "P2",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "轻量推理框架，triton kernel 实现可对照"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "lectures",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "gpu-mode/lectures",
-      "ahead": 3,
-      "behind": 2,
-      "language": "Notebook",
-      "priority": "P1",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "GPU MODE 讲座材料，性能分析专题"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "dataflowr-notebooks",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "dataflowr/notebooks",
-      "ahead": 16,
-      "behind": 0,
-      "language": "Notebook",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "深度学习课程笔记，按需查阅"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "LLM-Workshop",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "tylerelyt/llm-sys-workshop",
-      "ahead": 8,
-      "behind": 0,
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "LLM 应用课程，与 Infra 主线弱相关"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "minGPT",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "karpathy/minGPT",
-      "ahead": 5,
-      "behind": 0,
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "GPT 最小实现，理解 Transformer 结构用"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "tutorials",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "triton-inference-server/tutorials",
-      "ahead": 7,
-      "behind": 11,
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Triton Inference Server 教程（注意与 Triton 语言区分）"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "ompi",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "open-mpi/ompi",
-      "ahead": 13,
-      "behind": 720,
-      "language": "C",
-      "priority": "P3",
-      "categories": [
-        "forks-and-translations",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "forks-and-translations": "MPI 实现，分布式通信理论参考",
-        "hpc-and-transferable": {
-          "signal": "MPI/分布式通信理论学习参考",
-          "usage": "P3，仅通信话题引用"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "Termius-Pro-zh_CN",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "ArcSurge/Termius-Pro-zh_CN",
-      "ahead": 18,
-      "behind": 21,
-      "language": "Python",
-      "priority": "无",
-      "categories": [
-        "forks-and-translations",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "forks-and-translations": "Termius 汉化中文包；自用 fork，与 AI Infra 无关",
-        "tools-and-unrelated": "Termius 汉化"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "Clay",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "chaun-yi7/Clay",
-      "language": "CSS",
-      "priority": "无",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Typora 主题（仿 Claude 配色）；自用 fork，与 AI Infra 无关"
-      },
-      "links_ok": true,
-      "ahead": 0,
-      "behind": 3
-    },
-    {
-      "name": "portfolio",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Markdown",
-      "license": "",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "系统作品集入口：学习路径、跨仓契约、证据索引与当前缺口",
-        "original-projects": {
-          "position": "holtwood-systems 的系统作品集入口：CUDA/Triton、推理运行时、Serving 与证据导航",
-          "resume": "讲述入口"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cuda-foundations",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C++",
-      "license": "MIT",
-      "contributors": "holtwood + CI bot",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "L1：CUDA 算子工程学习路径（原 cuda-kernel-academy）",
-        "original-projects": {
-          "position": "CUDA 算子工程学习路径，SGEMM 到可复用推理组件（原 cuda-kernel-academy）",
-          "resume": "Kernel 主项目之一"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "trifuse",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Python",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "L2：Triton 算子库 + torch.library 注册",
-        "original-projects": {
-          "position": "Triton 算子库（RMSNorm+RoPE/SwiGLU/FlashAttention/SGEMM）+ torch.library 注册",
-          "resume": "Kernel 主项目之一"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cuflash",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "CUDA",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "L3：CUDA C++ FlashAttention 前后向（WMMA）",
-        "original-projects": {
-          "position": "从零 CUDA C++ FlashAttention 前后向（FP16/BF16 WMMA），含 grid.y 越界修复与 causal 跳过优化",
-          "resume": "Kernel 主项目之一"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "tiny-llm",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C++",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "L4：CUDA 原生 C++ 推理引擎（GGUF/W8A16/分页 KV）",
-        "original-projects": {
-          "position": "CUDA 原生 C++ 推理引擎：GGUF 加载、W8A16 量化、分页 KV；性能数字以仓库当前报告为准",
-          "resume": "推理系统主项目"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "paged-serving",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Rust",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "organizations",
-        "original-projects"
-      ],
-      "notes": {
-        "organizations": "L4：PagedAttention 分页 KV + Continuous Batching 控制面",
-        "original-projects": {
-          "position": "PagedAttention 分页 KV + Continuous Batching 控制面（Rust）；3 并发 e2e 与 llama.cpp greedy 对齐（诚实记录量化差异）",
-          "resume": "与 tiny-llm 组成推理系统主项目"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": ".github",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "",
-      "license": "",
-      "contributors": "",
-      "categories": [
-        "organizations"
-      ],
-      "notes": {
-        "organizations": "组织级配置"
-      }
-    },
-    {
-      "name": "fq-compressor",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C++",
-      "priority": "P0",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "C++23 高性能 FASTQ 压缩：3.97x 压缩比、O(1) 随机访问、oneTBB 并发流水线、CI/Sanitizer",
-          "resume": "C++ 工程质量辅助项目"
-        },
-        "hpc-and-transferable": {
-          "signal": "C++23、oneTBB 并发流水线、CI/Sanitizer、O(1) 随机访问数据结构",
-          "usage": "C++ 工程质量辅助项目（P0 辅助）"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "fastq-tools",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C++",
-      "priority": "P0",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "FASTQ 质控工具：零拷贝 I/O、TBB 流水线",
-          "resume": "C++ 工程辅助"
-        },
-        "hpc-and-transferable": {
-          "signal": "零拷贝 I/O、流水线设计",
-          "usage": "辅助"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "minibwa-rust",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Rust",
-      "priority": "P0",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "Rust 重写 BWA 序列比对核心",
-          "resume": "系统能力辅助"
-        },
-        "hpc-and-transferable": {
-          "signal": "Rust 系统编程、算法重写",
-          "usage": "辅助"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "fq-compressor-rust",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Rust",
-      "priority": "P3",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "fq-compressor 的 Rust 版本",
-          "resume": "辅助"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "micos-2024",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "宏基因组综合分析平台（猛犸杯 2024 参赛项目）",
-          "resume": "历史项目"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "wiki-bioinfo",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "MDX",
-      "priority": "P3",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "中文生物信息知识库",
-          "resume": "社区贡献展示"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "awesome-bioinfo-algorithms",
-      "account": "holtwood-genomics",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Python",
-      "priority": "P3",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "算法知识库 + CLI 维护工具",
-          "resume": "低优先级"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "compress-kit",
-      "account": "holtwood-projects",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C++",
-      "priority": "P2",
-      "categories": [
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "hpc-and-transferable": {
-          "signal": "跨语言压缩算法与二进制级验证",
-          "usage": "低优先级"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cudaimg",
-      "account": "holtwood-projects",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "CUDA",
-      "priority": "P2",
-      "categories": [
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "hpc-and-transferable": {
-          "signal": "CUDA 图像处理",
-          "usage": "可作 CUDA 广度证据"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "awesome-compression",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "无损压缩算法/库/工具中文精选清单（个人号维护）"
-      },
-      "links_ok": true,
-      "language": "Markdown",
-      "domain": "资源索引",
-      "ai_relevance": "低",
-      "resume_level": "低"
-    },
-    {
-      "name": "imshane-site",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "「简说笔记」个人站点（Astro Nano）"
-      },
-      "links_ok": true,
-      "language": "Astro",
-      "domain": "个人站点",
-      "ai_relevance": "无",
-      "resume_level": "无"
-    },
-    {
-      "name": "lsix",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "终端图片预览脚本；2025-07 DMCA 下架，API 返回 451，GitHub 不提供删除/转移入口，仅作记录"
-      },
-      "links_ok": false,
-      "upstream": "",
-      "language": "Shell",
-      "priority": "无"
-    },
-    {
-      "name": "DLX",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "自建翻译 API 服务；自用 fork，与 AI Infra 无关"
-      },
-      "links_ok": true,
-      "upstream": "OwO-Network/DLX",
-      "language": "Go",
-      "priority": "无",
-      "ahead": 0,
-      "behind": 22
-    },
-    {
-      "name": "axonhub",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "开源 AI Gateway（多模型统一接入）；自用 fork，与主线弱相关"
-      },
-      "links_ok": true,
-      "upstream": "looplj/axonhub",
-      "language": "Go",
-      "priority": "无",
-      "ahead": 0,
-      "behind": 387
-    },
-    {
-      "name": "fruit-ninja-dojo",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "原生 Canvas 水果忍者小游戏；自用 fork"
-      },
-      "links_ok": true,
-      "upstream": "yongqixue99-hue/fruit-ninja-dojo",
-      "language": "HTML",
-      "priority": "无",
-      "ahead": 0,
-      "behind": 0
-    },
-    {
-      "name": "gpt6-astra-one-shot-games",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "GPT-6 Astra One Shot 小游戏合集；自用 fork"
-      },
-      "links_ok": true,
-      "upstream": "Ayi1337/gpt6-astra-one-shot-games",
-      "language": "HTML",
-      "priority": "无",
-      "ahead": 1,
-      "behind": 0
-    },
-    {
-      "name": "massCode",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "开发者工作区（代码片段/笔记/HTTP 请求）；自用 fork"
-      },
-      "links_ok": true,
-      "upstream": "massCodeIO/massCode",
-      "language": "TypeScript",
-      "priority": "无",
-      "ahead": 0,
-      "behind": 125
-    },
-    {
-      "name": "patch-devin",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Devin CLI 系统提示词补丁工具；自用 fork"
-      },
-      "links_ok": true,
-      "upstream": "a0yark/patch-devin",
-      "language": "Python",
-      "priority": "无",
-      "ahead": 0,
-      "behind": 0
-    },
-    {
-      "name": "web_search_devin",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Devin 服务端 Web 搜索 MCP 服务器；自用 fork"
-      },
-      "links_ok": true,
-      "upstream": "mimimaster/windsurf-search-mcp",
-      "language": "JavaScript",
-      "priority": "无",
-      "ahead": 2,
-      "behind": 0
-    },
-    {
-      "name": ".github",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "",
-      "domain": "账号配置",
-      "ai_relevance": "无",
-      "resume_level": "无",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "账号级社区健康文件与 Issue/PR 模板"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "kvtier",
-      "account": "holtwood-systems",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Python",
-      "license": "",
-      "contributors": "holtwood",
-      "priority": "P1",
-      "categories": [
-        "organizations",
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "organizations": "主动研究：SGLang HiCache / vLLM KV offloading 的分层复现",
-        "original-projects": {
-          "position": "KV Cache 分层研究：单卡 L2 微基准与上游 HiCache 贡献",
-          "resume": "系统研究项目"
-        },
-        "hpc-and-transferable": {
-          "signal": "memory hierarchy / KV tiering / 结果包审计",
-          "usage": "P1"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "ai-infra-serving-study-plan",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "Markdown",
-      "domain": "学习计划",
-      "ai_relevance": "高",
-      "resume_level": "中",
-      "categories": [
-        "holtwood-owned"
-      ],
-      "notes": {
-        "holtwood-owned": "AI Infra（LLM serving）学习计划：kernel、vLLM/SGLang 内部与 mini serving engine"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "ai-infra-radar",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "Python",
-      "domain": "贡献雷达",
-      "ai_relevance": "中",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "holtwood-owned": "AI Infra 上游 issue/discussion 发现与 triage 工具",
-        "tools-and-unrelated": "上游贡献雷达"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cmdc-statusline",
-      "account": "holtwood",
-      "visibility": "public",
-      "property": "original",
-      "language": "TypeScript",
-      "domain": "开发者工具",
-      "ai_relevance": "低",
-      "resume_level": "低",
-      "categories": [
-        "holtwood-owned",
-        "tools-and-unrelated"
-      ],
-      "notes": {
-        "holtwood-owned": "Command Code 状态栏：模型、上下文、成本、git 状态",
-        "tools-and-unrelated": "Command Code 状态栏"
-      },
-      "links_ok": true
-    },
-    {
-      "name": "devinmonitor",
-      "account": "holtwood-forks",
-      "visibility": "public",
-      "property": "fork",
-      "upstream": "garywhat/devinmonitor",
-      "language": "Go",
-      "license": "MIT",
-      "priority": "无",
-      "categories": [
-        "forks-and-translations"
-      ],
-      "notes": {
-        "forks-and-translations": "Devin CLI 的 Token 与成本监控 TUI；自用 fork"
-      },
-      "links_ok": true,
-      "ahead": 0,
-      "behind": 0
-    },
-    {
-      "name": "perf-race-lab",
-      "account": "holtwood-arena",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Python",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P0",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "性能工程竞赛实验室：Speed Demon / 1BRC / PPC / DIMACS / AHC；数字绑定硬件与证据",
-          "resume": "性能工程公开信号"
-        },
-        "hpc-and-transferable": {
-          "signal": "性能工程方法论、单变量实验与证据记录",
-          "usage": "P0 公开信号"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "kunpeng-s2-conv",
-      "account": "holtwood-arena",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C",
-      "license": "MIT",
-      "contributors": "holtwood",
-      "priority": "P1",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "Kunpeng S2 FP32 2D convolution 优化：x86 本地 ×17–21.6；鲲鹏平台未复测",
-          "resume": "HPC 辅助"
-        },
-        "hpc-and-transferable": {
-          "signal": "SIMD、访存分块、单变量归因",
-          "usage": "P1 辅助"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "kunpeng-s3-openfoam",
-      "account": "holtwood-arena",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "C",
-      "license": "",
-      "contributors": "holtwood",
-      "priority": "P2",
-      "categories": [
-        "original-projects",
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "OpenFOAM v2606 simpleFoam 静态研究；未参赛、未上机，已归档",
-          "resume": "HPC 调研样本"
-        },
-        "hpc-and-transferable": {
-          "signal": "应用级 HPC 调研、可修改范围与 A/B 协议",
-          "usage": "P2"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "cloud-bench",
-      "account": "holtwood-projects",
-      "visibility": "public",
-      "property": "org-project",
-      "language": "Shell",
-      "priority": "P2",
-      "categories": [
-        "hpc-and-transferable"
-      ],
-      "notes": {
-        "hpc-and-transferable": {
-          "signal": "云服务器 p99 长尾、%steal 超售检测、指令集检查",
-          "usage": "辅助"
-        }
-      },
-      "links_ok": true
-    },
-    {
-      "name": "gpumode-vectorsum",
-      "account": "holtwood-arena",
-      "visibility": "public",
-      "property": "original",
-      "language": "Python",
-      "categories": [
-        "original-projects"
-      ],
-      "notes": {
-        "original-projects": {
-          "position": "GPU MODE PMP_v2 vectorsum_v2：A100 141.865 μs，榜单 43/120；Triton 两阶段归约",
-          "resume": "中（有公开榜单与硬件绑定的性能数字）"
-        }
-      },
-      "links_ok": true,
-      "license": "MIT"
+  "holtwood-systems": {
+   "public": 10,
+   "private": 5,
+   "forks": 0,
+   "note": "AI Infra / HPC 系统"
+  },
+  "holtwood-arena": {
+   "public": 6,
+   "private": 40,
+   "forks": 0,
+   "note": "比赛与 benchmark"
+  },
+  "holtwood-forks": {
+   "public": 33,
+   "private": 0,
+   "forks": 32,
+   "note": "上游研读"
+  },
+  "holtwood-projects": {
+   "public": 23,
+   "private": 1,
+   "forks": 0,
+   "note": "历史应用与工具 · 维护模式"
+  },
+  "holtwood-genomics": {
+   "public": 9,
+   "private": 4,
+   "forks": 0,
+   "note": "生信旧主线 · 维护模式"
+  }
+ },
+ "repos": [
+  {
+   "name": "repo-registry",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "Markdown",
+   "domain": "仓库导航",
+   "ai_relevance": "中",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "本仓库：全部仓库盘点与 deep-dives"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "repos-db",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "meta",
+   "language": "HTML",
+   "domain": "重定向",
+   "ai_relevance": "低",
+   "resume_level": "低",
+   "categories": [],
+   "notes": {
+    "repo-registry": "旧名 Pages 跳转仓，仅保留 /repos-db/ 子路径跳转"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "stars-index",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "Python",
+   "domain": "资源索引",
+   "ai_relevance": "低",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "holtwood-owned": "1300+ Star 项目分类索引",
+    "tools-and-unrelated": "1300+ Star 项目分类索引（本 Hub 不复制其内容）"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "stars-db",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "meta",
+   "language": "HTML",
+   "domain": "重定向",
+   "ai_relevance": "低",
+   "resume_level": "低",
+   "categories": [],
+   "notes": {
+    "stars-index": "旧名 Pages 跳转仓，仅保留 /stars-db/ 子路径跳转"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cpp-high-performance-guide",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "original",
+   "language": "C++",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "domain": "性能工程",
+   "ai_relevance": "中",
+   "resume_level": "中",
+   "categories": [
+    "organizations",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "hpc-and-transferable": {
+     "signal": "C++20 性能工程、SIMD、内存优化、基准测试",
+     "usage": "辅助；内容可作面试复习材料"
+    },
+    "organizations": "可运行的 C++20 性能工程指南：示例、基准、VitePress 文档站"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "bitcal",
+   "account": "holtwood-projects",
+   "visibility": "public",
+   "property": "original",
+   "language": "C++",
+   "domain": "位运算练习",
+   "ai_relevance": "低",
+   "resume_level": "低",
+   "categories": [
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "hpc-and-transferable": {
+     "signal": "C++23、AVX2 位运算",
+     "usage": "低优先级"
     }
-  ],
-  "retired": [
-    {
-      "old": "open-infra-ai",
-      "status": "renamed",
-      "note": "组织改名 → holtwood-systems；组织根 404，仓库级 301"
-    },
-    {
-      "old": "cannjudge",
-      "status": "renamed",
-      "note": "组织改名 → holtwood-arena；组织根 404，仓库级 301"
-    },
-    {
-      "old": "open-infra-ai/open-infra-ai",
-      "status": "renamed",
-      "note": "→ holtwood-systems/portfolio"
-    },
-    {
-      "old": "holtwood/race",
-      "status": "transferred",
-      "note": "→ holtwood-arena/perf-race-lab"
-    },
-    {
-      "old": "holtwood/kunpeng-*",
-      "status": "transferred",
-      "note": "→ holtwood-arena/kunpeng-*"
-    },
-    {
-      "old": "holtwood/ai-infra-serving",
-      "status": "renamed",
-      "note": "→ holtwood/ai-infra-serving-study-plan"
-    },
-    {
-      "old": "holtwood-projects/JadeAI",
-      "status": "transferred",
-      "note": "→ holtwood-forks/JadeAI"
-    },
-    {
-      "old": "open-infra-ai/ai-infra-radar",
-      "status": "transferred",
-      "note": "→ holtwood/ai-infra-radar"
-    },
-    {
-      "old": "cannjudge（私有赛事工具与赛题仓）",
-      "status": "migrated",
-      "note": "已统一迁入 holtwood-arena；私有，不在公开文档中列举具体仓库名"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "tensortonic-solutions",
+   "account": "holtwood-arena",
+   "visibility": "public",
+   "property": "original",
+   "language": "Python",
+   "domain": "练习解答",
+   "ai_relevance": "中",
+   "resume_level": "低",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "TensorTonic 题解记录：按题整理的可运行解答",
+     "resume": "低（练习记录，不作作品集主线）"
     }
-  ]
+   },
+   "links_ok": true,
+   "license": "MIT"
+  },
+  {
+   "name": "awesome-cursorrules-zh",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "JavaScript",
+   "domain": "工具资源",
+   "ai_relevance": "无",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "holtwood-owned": "Cursor 规则中文精选（AI 翻译/整理性质）",
+    "tools-and-unrelated": "Cursor 规则中文精选（AI 翻译/整理性质）"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "hugo-blog",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "CSS",
+   "domain": "博客",
+   "ai_relevance": "无",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "holtwood-owned": "个人博客站点",
+    "tools-and-unrelated": "个人博客"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "holtwood",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "Markdown",
+   "domain": "个人主页",
+   "ai_relevance": "低",
+   "resume_level": "中",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "Profile 展示页"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "JadeAI",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "language": "TypeScript",
+   "domain": "求职工具",
+   "ai_relevance": "高",
+   "resume_level": "中",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "AI 简历/求职工作台 fork;上游 LingyiChen-AI/JadeAI。维护型衍生:桌面端/SEO/安全加固,补丁分支 security/share-hardening 已向上游提 PR(#103)"
+   },
+   "links_ok": true,
+   "upstream": "LingyiChen-AI/JadeAI",
+   "priority": "无",
+   "ahead": 183,
+   "behind": 0
+  },
+  {
+   "name": "cuda-samples",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "NVIDIA/cuda-samples",
+   "ahead": 26,
+   "behind": 2,
+   "language": "C++",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "CUDA 特性官方示例；只跑 0_Introduction、2_Concepts_and_Techniques、矩阵乘法相关样例"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "SGEMM_CUDA",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "siboehm/SGEMM_CUDA",
+   "ahead": 2,
+   "behind": 0,
+   "language": "CUDA",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "SGEMM 优化阶梯（naive→WMMA）经典教程，已中文化"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cuda-course",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "Infatoshi/cuda-course",
+   "ahead": 2,
+   "behind": 0,
+   "language": "CUDA",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "CUDA 入门课程，与 cuda-samples 互补，选其一"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "Triton-Puzzles",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "gpu-mode/Triton-Puzzles",
+   "ahead": 2,
+   "behind": 0,
+   "language": "Notebook",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Triton 动手练习，第 4 周配合使用"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "extension-cpp",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "pytorch/extension-cpp",
+   "ahead": 5,
+   "behind": 2,
+   "language": "Python",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "PyTorch C++ 扩展官方模板"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "nano-vllm",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "GeeeekExplorer/nano-vllm",
+   "ahead": 3,
+   "behind": 0,
+   "language": "Python",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "极简 vLLM 复现，理解 PagedAttention 最短路径"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "mini-sglang",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "sgl-project/mini-sglang",
+   "ahead": 6,
+   "behind": 0,
+   "language": "Python",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "紧凑版 SGLang，理解 serving 主循环"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "flash-attention",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "Dao-AILab/flash-attention",
+   "ahead": 2,
+   "behind": 157,
+   "language": "Python/CUDA",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "只读 core 目录 FlashAttention 前向实现"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "flashinfer",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "flashinfer-ai/flashinfer",
+   "ahead": 8,
+   "behind": 4101,
+   "language": "Python/CUDA",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Kernel 库，对照 triton-fused-ops 的 API 设计"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "vllm",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "vllm-project/vllm",
+   "ahead": 14,
+   "behind": 8546,
+   "language": "Python",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "只读 core scheduler、block manager、worker 主链路"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "sglang",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "sgl-project/sglang",
+   "ahead": 12,
+   "behind": 9463,
+   "language": "Python",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "只读 scheduler 与 router"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "TensorRT-LLM",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "NVIDIA/TensorRT-LLM",
+   "ahead": 1,
+   "behind": 4230,
+   "language": "Python/C++",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "只读 attention/quantization 文档与 benchmark 目录"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "triton",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "triton-lang/triton",
+   "ahead": 0,
+   "behind": 991,
+   "language": "MLIR",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "只读 python/triton 语言前端与 tutorial"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "tvm",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "apache/tvm",
+   "ahead": 1,
+   "behind": 466,
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "仅投 ML Compiler 岗时读 tensor expression 与 TE 调度"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "LightLLM",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "ModelTC/LightLLM",
+   "ahead": 12,
+   "behind": 217,
+   "language": "Python",
+   "priority": "P2",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "轻量推理框架，triton kernel 实现可对照"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "lectures",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "gpu-mode/lectures",
+   "ahead": 3,
+   "behind": 2,
+   "language": "Notebook",
+   "priority": "P1",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "GPU MODE 讲座材料，性能分析专题"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "dataflowr-notebooks",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "dataflowr/notebooks",
+   "ahead": 16,
+   "behind": 0,
+   "language": "Notebook",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "深度学习课程笔记，按需查阅"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "LLM-Workshop",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "tylerelyt/llm-sys-workshop",
+   "ahead": 8,
+   "behind": 0,
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "LLM 应用课程，与 Infra 主线弱相关"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "minGPT",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "karpathy/minGPT",
+   "ahead": 5,
+   "behind": 0,
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "GPT 最小实现，理解 Transformer 结构用"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "tutorials",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "triton-inference-server/tutorials",
+   "ahead": 7,
+   "behind": 11,
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Triton Inference Server 教程（注意与 Triton 语言区分）"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "ompi",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "open-mpi/ompi",
+   "ahead": 13,
+   "behind": 730,
+   "language": "C",
+   "priority": "P3",
+   "categories": [
+    "forks-and-translations",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "forks-and-translations": "MPI 实现，分布式通信理论参考",
+    "hpc-and-transferable": {
+     "signal": "MPI/分布式通信理论学习参考",
+     "usage": "P3，仅通信话题引用"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "Termius-Pro-zh_CN",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "ArcSurge/Termius-Pro-zh_CN",
+   "ahead": 18,
+   "behind": 21,
+   "language": "Python",
+   "priority": "无",
+   "categories": [
+    "forks-and-translations",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "forks-and-translations": "Termius 汉化中文包；自用 fork，与 AI Infra 无关",
+    "tools-and-unrelated": "Termius 汉化"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "Clay",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "chaun-yi7/Clay",
+   "language": "CSS",
+   "priority": "无",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Typora 主题（仿 Claude 配色）；自用 fork，与 AI Infra 无关"
+   },
+   "links_ok": true,
+   "ahead": 0,
+   "behind": 3
+  },
+  {
+   "name": "portfolio",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Markdown",
+   "license": "",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "系统作品集入口：学习路径、跨仓契约、证据索引与当前缺口",
+    "original-projects": {
+     "position": "holtwood-systems 的系统作品集入口：CUDA/Triton、推理运行时、Serving 与证据导航",
+     "resume": "讲述入口"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cuda-foundations",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "license": "MIT",
+   "contributors": "holtwood + CI bot",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "L1：CUDA 算子工程学习路径（原 cuda-kernel-academy）",
+    "original-projects": {
+     "position": "CUDA 算子工程学习路径，SGEMM 到可复用推理组件（原 cuda-kernel-academy）",
+     "resume": "Kernel 主项目之一"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "trifuse",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "L2：Triton 算子库 + torch.library 注册",
+    "original-projects": {
+     "position": "Triton 算子库（RMSNorm+RoPE/SwiGLU/FlashAttention/SGEMM）+ torch.library 注册",
+     "resume": "Kernel 主项目之一"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cuflash",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "CUDA",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "L3：CUDA C++ FlashAttention 前后向（WMMA）",
+    "original-projects": {
+     "position": "从零 CUDA C++ FlashAttention 前后向（FP16/BF16 WMMA），含 grid.y 越界修复与 causal 跳过优化",
+     "resume": "Kernel 主项目之一"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "tiny-llm",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "L4：CUDA 原生 C++ 推理引擎（GGUF/W8A16/分页 KV）",
+    "original-projects": {
+     "position": "CUDA 原生 C++ 推理引擎：GGUF 加载、W8A16 量化、分页 KV；性能数字以仓库当前报告为准",
+     "resume": "推理系统主项目"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "paged-serving",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Rust",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "organizations",
+    "original-projects"
+   ],
+   "notes": {
+    "organizations": "L4：PagedAttention 分页 KV + Continuous Batching 控制面",
+    "original-projects": {
+     "position": "PagedAttention 分页 KV + Continuous Batching 控制面（Rust）；3 并发 e2e 与 llama.cpp greedy 对齐（诚实记录量化差异）",
+     "resume": "与 tiny-llm 组成推理系统主项目"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": ".github",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "",
+   "license": "",
+   "contributors": "",
+   "categories": [
+    "organizations"
+   ],
+   "notes": {
+    "organizations": "组织级配置"
+   }
+  },
+  {
+   "name": "fq-compressor",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "priority": "P0",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "C++23 高性能 FASTQ 压缩：3.97x 压缩比、O(1) 随机访问、oneTBB 并发流水线、CI/Sanitizer",
+     "resume": "C++ 工程质量辅助项目"
+    },
+    "hpc-and-transferable": {
+     "signal": "C++23、oneTBB 并发流水线、CI/Sanitizer、O(1) 随机访问数据结构",
+     "usage": "C++ 工程质量辅助项目（P0 辅助）"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "fastq-tools",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "priority": "P0",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "FASTQ 质控工具：零拷贝 I/O、TBB 流水线",
+     "resume": "C++ 工程辅助"
+    },
+    "hpc-and-transferable": {
+     "signal": "零拷贝 I/O、流水线设计",
+     "usage": "辅助"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "minibwa-rust",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Rust",
+   "priority": "P0",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "Rust 重写 BWA 序列比对核心",
+     "resume": "系统能力辅助"
+    },
+    "hpc-and-transferable": {
+     "signal": "Rust 系统编程、算法重写",
+     "usage": "辅助"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "fq-compressor-rust",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Rust",
+   "priority": "P3",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "fq-compressor 的 Rust 版本",
+     "resume": "辅助"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "micos-2024",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "宏基因组综合分析平台（猛犸杯 2024 参赛项目）",
+     "resume": "历史项目"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "wiki-bioinfo",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "MDX",
+   "priority": "P3",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "中文生物信息知识库",
+     "resume": "社区贡献展示"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "awesome-bioinfo-algorithms",
+   "account": "holtwood-genomics",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "priority": "P3",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "算法知识库 + CLI 维护工具",
+     "resume": "低优先级"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "compress-kit",
+   "account": "holtwood-projects",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "priority": "P2",
+   "categories": [
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "hpc-and-transferable": {
+     "signal": "跨语言压缩算法与二进制级验证",
+     "usage": "低优先级"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cudaimg",
+   "account": "holtwood-projects",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "CUDA",
+   "priority": "P2",
+   "categories": [
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "hpc-and-transferable": {
+     "signal": "CUDA 图像处理",
+     "usage": "可作 CUDA 广度证据"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "awesome-compression",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "无损压缩算法/库/工具中文精选清单（个人号维护）"
+   },
+   "links_ok": true,
+   "language": "Markdown",
+   "domain": "资源索引",
+   "ai_relevance": "低",
+   "resume_level": "低"
+  },
+  {
+   "name": "imshane-site",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "「简说笔记」个人站点（Astro Nano）"
+   },
+   "links_ok": true,
+   "language": "Astro",
+   "domain": "个人站点",
+   "ai_relevance": "无",
+   "resume_level": "无"
+  },
+  {
+   "name": "lsix",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "终端图片预览脚本；2025-07 DMCA 下架，API 返回 451，GitHub 不提供删除/转移入口，仅作记录"
+   },
+   "links_ok": false,
+   "upstream": "",
+   "language": "Shell",
+   "priority": "无"
+  },
+  {
+   "name": "DLX",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "自建翻译 API 服务；自用 fork，与 AI Infra 无关"
+   },
+   "links_ok": true,
+   "upstream": "OwO-Network/DLX",
+   "language": "Go",
+   "priority": "无",
+   "ahead": 0,
+   "behind": 22
+  },
+  {
+   "name": "axonhub",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "开源 AI Gateway（多模型统一接入）；自用 fork，与主线弱相关"
+   },
+   "links_ok": true,
+   "upstream": "looplj/axonhub",
+   "language": "Go",
+   "priority": "无",
+   "ahead": 0,
+   "behind": 387
+  },
+  {
+   "name": "fruit-ninja-dojo",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "原生 Canvas 水果忍者小游戏；自用 fork"
+   },
+   "links_ok": true,
+   "upstream": "yongqixue99-hue/fruit-ninja-dojo",
+   "language": "HTML",
+   "priority": "无",
+   "ahead": 0,
+   "behind": 0
+  },
+  {
+   "name": "gpt6-astra-one-shot-games",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "GPT-6 Astra One Shot 小游戏合集；自用 fork"
+   },
+   "links_ok": true,
+   "upstream": "Ayi1337/gpt6-astra-one-shot-games",
+   "language": "HTML",
+   "priority": "无",
+   "ahead": 1,
+   "behind": 0
+  },
+  {
+   "name": "massCode",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "开发者工作区（代码片段/笔记/HTTP 请求）；自用 fork"
+   },
+   "links_ok": true,
+   "upstream": "massCodeIO/massCode",
+   "language": "TypeScript",
+   "priority": "无",
+   "ahead": 0,
+   "behind": 125
+  },
+  {
+   "name": "patch-devin",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Devin CLI 系统提示词补丁工具；自用 fork"
+   },
+   "links_ok": true,
+   "upstream": "a0yark/patch-devin",
+   "language": "Python",
+   "priority": "无",
+   "ahead": 0,
+   "behind": 0
+  },
+  {
+   "name": "web_search_devin",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Devin 服务端 Web 搜索 MCP 服务器；自用 fork"
+   },
+   "links_ok": true,
+   "upstream": "mimimaster/windsurf-search-mcp",
+   "language": "JavaScript",
+   "priority": "无",
+   "ahead": 2,
+   "behind": 0
+  },
+  {
+   "name": ".github",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "",
+   "domain": "账号配置",
+   "ai_relevance": "无",
+   "resume_level": "无",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "账号级社区健康文件与 Issue/PR 模板"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "kvtier",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "license": "",
+   "contributors": "holtwood",
+   "priority": "P1",
+   "categories": [
+    "organizations",
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "organizations": "主动研究：SGLang HiCache / vLLM KV offloading 的分层复现",
+    "original-projects": {
+     "position": "KV Cache 分层研究：单卡 L2 微基准与上游 HiCache 贡献",
+     "resume": "系统研究项目"
+    },
+    "hpc-and-transferable": {
+     "signal": "memory hierarchy / KV tiering / 结果包审计",
+     "usage": "P1"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "tptax",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P1",
+   "categories": [
+    "organizations",
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "organizations": "主动研究：昇腾 HCCL 通信成本两区制模型 + serving 副本/TP 决策框架（可重跑微基准）",
+    "original-projects": {
+     "position": "TP 通信税实测成本模型：latency floor + 带宽渐近，decode 逐步算账",
+     "resume": "系统研究项目"
+    },
+    "hpc-and-transferable": {
+     "signal": "collective communication / serving parallelism / 测量方法学",
+     "usage": "P1"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "ai-infra-serving-study-plan",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "Markdown",
+   "domain": "学习计划",
+   "ai_relevance": "高",
+   "resume_level": "中",
+   "categories": [
+    "holtwood-owned"
+   ],
+   "notes": {
+    "holtwood-owned": "AI Infra（LLM serving）学习计划：kernel、vLLM/SGLang 内部与 mini serving engine"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "ai-infra-radar",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "Python",
+   "domain": "贡献雷达",
+   "ai_relevance": "中",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "holtwood-owned": "AI Infra 上游 issue/discussion 发现与 triage 工具",
+    "tools-and-unrelated": "上游贡献雷达"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cmdc-statusline",
+   "account": "holtwood",
+   "visibility": "public",
+   "property": "original",
+   "language": "TypeScript",
+   "domain": "开发者工具",
+   "ai_relevance": "低",
+   "resume_level": "低",
+   "categories": [
+    "holtwood-owned",
+    "tools-and-unrelated"
+   ],
+   "notes": {
+    "holtwood-owned": "Command Code 状态栏：模型、上下文、成本、git 状态",
+    "tools-and-unrelated": "Command Code 状态栏"
+   },
+   "links_ok": true
+  },
+  {
+   "name": "devinmonitor",
+   "account": "holtwood-forks",
+   "visibility": "public",
+   "property": "fork",
+   "upstream": "garywhat/devinmonitor",
+   "language": "Go",
+   "license": "MIT",
+   "priority": "无",
+   "categories": [
+    "forks-and-translations"
+   ],
+   "notes": {
+    "forks-and-translations": "Devin CLI 的 Token 与成本监控 TUI；自用 fork"
+   },
+   "links_ok": true,
+   "ahead": 0,
+   "behind": 0
+  },
+  {
+   "name": "perf-race-lab",
+   "account": "holtwood-arena",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Python",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P0",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "性能工程竞赛实验室：Speed Demon / 1BRC / PPC / DIMACS / AHC；数字绑定硬件与证据",
+     "resume": "性能工程公开信号"
+    },
+    "hpc-and-transferable": {
+     "signal": "性能工程方法论、单变量实验与证据记录",
+     "usage": "P0 公开信号"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "kunpeng-s2-conv",
+   "account": "holtwood-arena",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C",
+   "license": "MIT",
+   "contributors": "holtwood",
+   "priority": "P1",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "Kunpeng S2 FP32 2D convolution 优化：x86 本地 ×17–21.6；鲲鹏平台未复测",
+     "resume": "HPC 辅助"
+    },
+    "hpc-and-transferable": {
+     "signal": "SIMD、访存分块、单变量归因",
+     "usage": "P1 辅助"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "kunpeng-s3-openfoam",
+   "account": "holtwood-arena",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C",
+   "license": "",
+   "contributors": "holtwood",
+   "priority": "P2",
+   "categories": [
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "OpenFOAM v2606 simpleFoam 静态研究；未参赛、未上机，已归档",
+     "resume": "HPC 调研样本"
+    },
+    "hpc-and-transferable": {
+     "signal": "应用级 HPC 调研、可修改范围与 A/B 协议",
+     "usage": "P2"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "cloud-bench",
+   "account": "holtwood-projects",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "Shell",
+   "priority": "P2",
+   "categories": [
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "hpc-and-transferable": {
+     "signal": "云服务器 p99 长尾、%steal 超售检测、指令集检查",
+     "usage": "辅助"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "gpumode-vectorsum",
+   "account": "holtwood-arena",
+   "visibility": "public",
+   "property": "original",
+   "language": "Python",
+   "categories": [
+    "original-projects"
+   ],
+   "notes": {
+    "original-projects": {
+     "position": "GPU MODE PMP_v2 vectorsum_v2：A100 141.865 μs，榜单 43/120；Triton 两阶段归约",
+     "resume": "中（有公开榜单与硬件绑定的性能数字）"
+    }
+   },
+   "links_ok": true,
+   "license": "MIT"
+  }
+ ],
+ "retired": [
+  {
+   "old": "open-infra-ai",
+   "status": "renamed",
+   "note": "组织改名 → holtwood-systems；组织根 404，仓库级 301"
+  },
+  {
+   "old": "cannjudge",
+   "status": "renamed",
+   "note": "组织改名 → holtwood-arena；组织根 404，仓库级 301"
+  },
+  {
+   "old": "open-infra-ai/open-infra-ai",
+   "status": "renamed",
+   "note": "→ holtwood-systems/portfolio"
+  },
+  {
+   "old": "holtwood/race",
+   "status": "transferred",
+   "note": "→ holtwood-arena/perf-race-lab"
+  },
+  {
+   "old": "holtwood/kunpeng-*",
+   "status": "transferred",
+   "note": "→ holtwood-arena/kunpeng-*"
+  },
+  {
+   "old": "holtwood/ai-infra-serving",
+   "status": "renamed",
+   "note": "→ holtwood/ai-infra-serving-study-plan"
+  },
+  {
+   "old": "holtwood-projects/JadeAI",
+   "status": "transferred",
+   "note": "→ holtwood-forks/JadeAI"
+  },
+  {
+   "old": "open-infra-ai/ai-infra-radar",
+   "status": "transferred",
+   "note": "→ holtwood/ai-infra-radar"
+  },
+  {
+   "old": "cannjudge（私有赛事工具与赛题仓）",
+   "status": "migrated",
+   "note": "已统一迁入 holtwood-arena；私有，不在公开文档中列举具体仓库名"
+  }
+ ]
 }
