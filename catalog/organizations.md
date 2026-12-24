@@ -17,7 +17,7 @@
 
 ## holtwood-systems（原创 AI Infra / HPC）
 
-9 个公开仓库，贡献者审计仅 holtwood（另有 CI/dependabot bot）。这是当前简历主线；
+10 个公开项目仓库（另有组织配置仓 `.github`），贡献者审计仅 holtwood（另有 CI/dependabot bot）。这是当前简历主线；
 下列仓库可以如实表述为“个人主导开发”的组织仓库。
 
 <!-- AUTO:start organizations -->
@@ -33,6 +33,7 @@
 | [.github](https://github.com/holtwood-systems/.github) | - | - | - | 组织级配置 |
 | [kvtier](https://github.com/holtwood-systems/kvtier) | Python | - | holtwood | 主动研究：SGLang HiCache / vLLM KV offloading 的分层复现 |
 | [tptax](https://github.com/holtwood-systems/tptax) | Python | MIT | holtwood | 主动研究：昇腾 HCCL 通信成本两区制模型 + serving 副本/TP 决策框架（可重跑微基准） |
+| [parakit](https://github.com/holtwood-systems/parakit) | C++ | Apache-2.0 | holtwood | 基础设施：轻量 C++20 并行脚手架（有界流水线、背压、保序提交） |
 <!-- AUTO:end organizations -->
 
 逐仓定位与简历用法见 [original-projects.md](original-projects.md)；性能数字的硬件/版本/命令

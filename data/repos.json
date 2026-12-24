@@ -8,8 +8,8 @@
    "note": "个人身份 / 索引 / 私有实验"
   },
   "holtwood-systems": {
-   "public": 10,
-   "private": 5,
+   "public": 11,
+   "private": 4,
    "forks": 0,
    "note": "AI Infra / HPC 系统"
   },
@@ -1234,6 +1234,33 @@
     "hpc-and-transferable": {
      "signal": "collective communication / serving parallelism / 测量方法学",
      "usage": "P1"
+    }
+   },
+   "links_ok": true
+  },
+  {
+   "name": "parakit",
+   "account": "holtwood-systems",
+   "visibility": "public",
+   "property": "org-project",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "contributors": "holtwood",
+   "priority": "P2",
+   "categories": [
+    "organizations",
+    "original-projects",
+    "hpc-and-transferable"
+   ],
+   "notes": {
+    "organizations": "基础设施：轻量 C++20 并行脚手架（有界流水线、背压、保序提交）",
+    "original-projects": {
+     "position": "轻量 C++20 并行基础设施：bounded queue、credit window、ordered pipeline 与错误传播（v0.5 scaffold，API 未稳定）",
+     "resume": "C++ 并发工程质量辅助项目"
+    },
+    "hpc-and-transferable": {
+     "signal": "C++20 concurrency、backpressure、ordered pipeline、tests/sanitizers",
+     "usage": "辅助；并发组件设计证据"
     }
    },
    "links_ok": true
