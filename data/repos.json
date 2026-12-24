@@ -3,7 +3,7 @@
  "accounts": {
   "holtwood": {
    "public": 13,
-   "private": 28,
+   "private": 18,
    "forks": 0,
    "note": "个人身份 / 索引 / 私有实验"
   },
@@ -27,9 +27,9 @@
   },
   "holtwood-projects": {
    "public": 23,
-   "private": 1,
+   "private": 11,
    "forks": 0,
-   "note": "历史应用与工具 · 维护模式"
+   "note": "小型产品、应用与工具"
   },
   "holtwood-genomics": {
    "public": 9,

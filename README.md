@@ -20,7 +20,7 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 | 原创系统 | [holtwood-systems](https://github.com/holtwood-systems) | 活跃 | CUDA/Triton 算子、推理运行时、Serving 控制面与可复现证据 |
 | 比赛与 benchmark | [holtwood-arena](https://github.com/holtwood-arena) | 活跃 | CANN / FlagOS / Kunpeng / Muse 工作区、题解记录与公开 `race` 实验室 |
 | 上游研读 | [holtwood-forks](https://github.com/holtwood-forks) | 常驻 | 上游源码阅读副本与本地补丁分支；不主张原创，不计入作品集 |
-| 历史应用 | [holtwood-projects](https://github.com/holtwood-projects) | 归档维护 | 可运行的应用与工具项目，只做必要修复 |
+| 小型产品与应用 | [holtwood-projects](https://github.com/holtwood-projects) | 活跃 | 小型产品、应用与工具项目；按产品独立维护 |
 | 生信旧主线 | [holtwood-genomics](https://github.com/holtwood-genomics) | 归档维护 | 生物信息与 C++/Rust 系统软件，只做必要修复 |
 
 归属、晋升、补丁、归档和命名规则见 [ARCHITECTURE.md](ARCHITECTURE.md)。
@@ -78,11 +78,11 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 <!-- AUTO:start accounts -->
 | 账号 | 可见仓库 | 公开 | 私有 | Fork |
 |------|---------|------|------|------|
-| holtwood（个人身份 / 索引 / 私有实验） | 41 | 13 | 28 | 0 |
+| holtwood（个人身份 / 索引 / 私有实验） | 31 | 13 | 18 | 0 |
 | holtwood-systems（AI Infra / HPC 系统） | 15 | 10 | 5 | 0 |
 | holtwood-arena（比赛与 benchmark） | 46 | 6 | 40 | 0 |
 | holtwood-forks（上游研读） | 33 | 33 | 0 | 32 |
-| holtwood-projects（历史应用与工具 · 维护模式） | 24 | 23 | 1 | 0 |
+| holtwood-projects（小型产品、应用与工具） | 34 | 23 | 11 | 0 |
 | holtwood-genomics（生信旧主线 · 维护模式） | 13 | 9 | 4 | 0 |
 <!-- AUTO:end accounts -->
 

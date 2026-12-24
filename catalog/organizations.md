@@ -12,7 +12,7 @@
 | holtwood-systems | Holtwood Systems | 原创 AI Infra / HPC 系统（P0）：CUDA/Triton、推理运行时、Serving 控制面 | 仅 holtwood |
 | holtwood-arena | Holtwood Arena | 比赛与 benchmark：公开赛道 + 私有赛事工作区 | 仅 holtwood |
 | holtwood-forks | Holtwood Forks | 上游源码研读副本，无原创项目 | 仅 holtwood |
-| holtwood-projects | Holtwood Projects | 历史应用与工具项目，维护模式 | 仅 holtwood |
+| holtwood-projects | Holtwood Projects | 小型产品、应用与工具项目 | 仅 holtwood |
 | holtwood-genomics | Holtwood Genomics | 生信系统软件旧主线，维护模式 | 仅 holtwood |
 
 ## holtwood-systems（原创 AI Infra / HPC）
@@ -61,9 +61,9 @@ FlagOS / Muse / AMD / ucup 等系列仍在推进。
 > 约定：不改写上游历史（不 rebase、不 squash），实验改动只放自己的分支，不推 upstream；
 > fork 不构成原创贡献，也不进入作品集计数。
 
-## holtwood-projects（历史应用与工具）
+## holtwood-projects（小型产品、应用与工具）
 
-23 个公开仓库 + 1 个私有仓库，维护模式。以完整可运行的工具与应用实验为主
+23 个公开仓库 + 11 个私有仓库。以小型产品、完整可运行的工具与应用实验为主
 （WebRTC、书签工具、压缩算法、CUDA 图像处理等），详见
 [original-projects.md](original-projects.md)。与 AI Infra 主线弱相关，个别
 （compress-kit、cudaimg、cloud-bench）可作为辅助证据。
