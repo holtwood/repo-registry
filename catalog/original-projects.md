@@ -23,6 +23,7 @@
 | [paged-serving](https://github.com/holtwood-systems/paged-serving) | holtwood-systems | PagedAttention 分页 KV + Continuous Batching 控制面（Rust）；3 并发 e2e 与 llama.cpp greedy 对齐（诚实记录量化差异） | 与 tiny-llm 组成推理系统主项目 |
 | [kvtier](https://github.com/holtwood-systems/kvtier) | holtwood-systems | KV Cache 分层研究：单卡 L2 微基准与上游 HiCache 贡献 | 系统研究项目 |
 | [tptax](https://github.com/holtwood-systems/tptax) | holtwood-systems | TP 通信税实测成本模型：latency floor + 带宽渐近，decode 逐步算账 | 系统研究项目 |
+| [parakit](https://github.com/holtwood-systems/parakit) | holtwood-systems | 轻量 C++20 并行基础设施：bounded queue、credit window、ordered pipeline 与错误传播（v0.5 scaffold，API 未稳定） | C++ 并发工程质量辅助项目 |
 | [perf-race-lab](https://github.com/holtwood-arena/perf-race-lab) | holtwood-arena | 性能工程竞赛实验室：Speed Demon / 1BRC / PPC / DIMACS / AHC；数字绑定硬件与证据 | 性能工程公开信号 |
 | [kunpeng-s2-conv](https://github.com/holtwood-arena/kunpeng-s2-conv) | holtwood-arena | Kunpeng S2 FP32 2D convolution 优化：x86 本地 ×17–21.6；鲲鹏平台未复测 | HPC 辅助 |
 | [kunpeng-s3-openfoam](https://github.com/holtwood-arena/kunpeng-s3-openfoam) | holtwood-arena | OpenFOAM v2606 simpleFoam 静态研究；未参赛、未上机，已归档 | HPC 调研样本 |

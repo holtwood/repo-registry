@@ -3,6 +3,14 @@
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
 
+## 2026-12-24
+
+### Added
+- `holtwood-systems/parakit` 转公开后入册：轻量 C++20 并行脚手架（bounded pipeline、backpressure、ordered commit），定位为 P2 / HPC 辅助项目。
+
+### Changed
+- `holtwood-systems` 计数随 `parakit` 公开修正为 public 11 / private 4；仅做本条入册与计数修正，未执行全量 audit，避免混入无关 fork ahead/behind 漂移。
+
 ## 2026-12-23
 
 ### Changed

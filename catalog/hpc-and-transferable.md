@@ -16,6 +16,7 @@
 | [cudaimg](https://github.com/holtwood-projects/cudaimg) | CUDA 图像处理 | 可作 CUDA 广度证据 |
 | [kvtier](https://github.com/holtwood-systems/kvtier) | memory hierarchy / KV tiering / 结果包审计 | P1 |
 | [tptax](https://github.com/holtwood-systems/tptax) | collective communication / serving parallelism / 测量方法学 | P1 |
+| [parakit](https://github.com/holtwood-systems/parakit) | C++20 concurrency、backpressure、ordered pipeline、tests/sanitizers | 辅助；并发组件设计证据 |
 | [perf-race-lab](https://github.com/holtwood-arena/perf-race-lab) | 性能工程方法论、单变量实验与证据记录 | P0 公开信号 |
 | [kunpeng-s2-conv](https://github.com/holtwood-arena/kunpeng-s2-conv) | SIMD、访存分块、单变量归因 | P1 辅助 |
 | [kunpeng-s3-openfoam](https://github.com/holtwood-arena/kunpeng-s3-openfoam) | 应用级 HPC 调研、可修改范围与 A/B 协议 | P2 |
