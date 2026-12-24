@@ -50,9 +50,9 @@ contributors 仅 holtwood（micos-2024 另有 dependabot）。仓库保留可复
 | [awesome-bioinfo-algorithms](https://github.com/holtwood-genomics/awesome-bioinfo-algorithms) | 算法知识库 + CLI 维护工具 | 低优先级 |
 <!-- AUTO:end original-projects-genomics -->
 
-## holtwood-projects — 历史应用与工具（维护模式）
+## holtwood-projects — 小型产品、应用与工具
 
-23 个公开仓库 + 1 个私有仓库；组织仅一名成员。与 AI Infra 主线弱相关，仅在对应话题中
+23 个公开仓库 + 11 个私有仓库；组织仅一名成员。与 AI Infra 主线弱相关，仅在对应话题中
 作为辅助证据：
 
 - [compress-kit](https://github.com/holtwood-projects/compress-kit)（C++/Go/Rust 跨语言压缩算法与二进制验证，P2）

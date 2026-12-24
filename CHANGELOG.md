@@ -3,6 +3,12 @@
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
 
+## 2026-12-23
+
+### Changed
+- 10 个私有应用/工具仓由 `holtwood` 转入 `holtwood-projects`；公开索引只登记迁移类别并同步计数（`holtwood` 私有 28 → 18、`holtwood-projects` 私有 1 → 11），确切对照留在私有对照仓。未执行全量 audit，避免混入无关 fork 漂移。
+- `holtwood-projects` 组织定位由「历史应用与工具 · 维护模式」改述为「小型产品、应用与工具」，对齐 ADR 2026-12-21 判据与本次归位。
+
 ## 2026-12-22
 
 ### Changed
