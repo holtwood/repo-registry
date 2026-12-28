@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sync_workspace import classify  # noqa: E402
+from sync_workspace import ACCOUNT_DIR_WHITELIST, classify  # noqa: E402
 
 
 class TestClassify(unittest.TestCase):
@@ -27,6 +27,13 @@ class TestClassify(unittest.TestCase):
         self.assertEqual(classify(0, 2, dirty=False), "ahead")
         self.assertEqual(classify(2, 0, dirty=False), "behind")
         self.assertEqual(classify(0, 0, dirty=False), "clean")
+
+
+class TestAccountDirWhitelist(unittest.TestCase):
+    def test_groups_is_no_longer_a_legal_account_entry(self):
+        arena_entries = ACCOUNT_DIR_WHITELIST["holtwood-arena"]
+        self.assertNotIn("groups", arena_entries)
+        self.assertIn(".agents", arena_entries)
 
 
 if __name__ == "__main__":

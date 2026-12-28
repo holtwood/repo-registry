@@ -3,6 +3,12 @@
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
 
+## 2026-12-27
+
+### Changed
+- ADR 视图决策：`holtwood-arena` 取消 `groups/` 软链目录；真实仓库保持平铺克隆，语义导航改由 `arena.yaml`、`INDEX.md` 与 `arena.py list/tree` 承担。账号目录「只放 git 仓库」的 `groups/` 例外废止。
+- `scripts/sync_workspace.py` 的账号目录白名单同步移除 `groups`，只保留 `.agents` 软链入口容器；补回归防止旧例外回流。
+
 ## 2026-12-24
 
 ### Added
