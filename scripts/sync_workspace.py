@@ -22,8 +22,8 @@ from pathlib import Path
 
 ACCOUNTS = ["holtwood", "holtwood-arena", "holtwood-forks",
             "holtwood-genomics", "holtwood-projects", "holtwood-systems"]
-# 账号目录下合法的非仓库条目（目前仅 arena 的 groups/ 软链视图）
-ACCOUNT_DIR_WHITELIST = {"holtwood-arena": {"groups", ".agents"}}
+# 账号目录下合法的非仓库条目（目前仅 arena 的 .agents 软链入口容器）
+ACCOUNT_DIR_WHITELIST = {"holtwood-arena": {".agents"}}
 
 
 def git(repo: Path, *args) -> str | None:

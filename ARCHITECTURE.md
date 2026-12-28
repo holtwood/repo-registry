@@ -1,6 +1,6 @@
 # 架构决策记录（ADR）：账号与仓库分层
 
-> 状态：生效中 · 最近修订 2026-12-23
+> 状态：生效中 · 最近修订 2026-12-27
 > 本文件回答一个问题：**一个新仓库该放哪、什么时候该搬家、什么时候该归档。**
 
 ## 1. 切分轴
@@ -127,6 +127,14 @@ GitHub 自动保留旧名 301。
 不是可见性变化：仓库仍保持私有，确切对照只记入私有对照仓。公开索引只更新计数、
 组织定位与迁移类别，不列举具体仓库名；本地目录与 `origin` 已按 §10 同步。
 
+### 2026-12-27 视图决策：arena 取消 `groups/` 软链目录
+
+`groups/` 曾是 `arena.yaml` 的文件系统物化视图，用软链接在本地表达
+`program/season/layer/group/repo`。它与「账号目录只放 git 仓库」的规则冲突，需要专门例外；
+同时只支持单一层级，路径深，且与 `INDEX.md` 的信息重复。自本决策起，arena 的真实仓库只做
+平铺克隆，语义导航只由 `arena.yaml`、`INDEX.md` 与 `arena.py list/tree` 提供；不再在账号目录
+生成或保留 `groups/`。
+
 ## 7. 可见性与索引
 
 - 私有仓可见性分级登记（2026-12-22 修订）：组织仓的**名称与一行定位**可进公开登记表
@@ -181,15 +189,13 @@ GitHub 自动保留旧名 301。
   收益为零），fork 一律跟随上游分支名。
 - **账号目录下只允许放 git 仓库**。非仓库材料统一进 `~/github/_inbox/<主题>/`，处理完再归档或删除；
   空占位目录不留（要有东西才建目录）。
-- 例外：`holtwood-arena/groups/` 是 `arena.py link` 生成的软链接视图，属于工具产物，保留；
-  只生成 `cannjudge/`、`events/`、`organization/` 三棵语义树，旧的平铺别名已移除。
-- 例外（2026-12-07）：账号目录根的 `AGENTS.md`、`CLAUDE.md` 与 `.agents/skills/` 同样是 `arena.py link` 生成的软链入口，
+- 例外（2026-12-07）：账号目录根的 `AGENTS.md`、`CLAUDE.md` 与 `.agents/skills/` 是 `arena.py link` 生成的软链入口，
   正文与技能源码在该组织的索引仓维护；在镜像根开启的代理会话由此读到组织规则与组织级 skill。
   它们不进版本库，删掉后重跑 `link` 即可重建。
-- 赛季工作区形态（2026-12-21 修订）：CANN 2026 赛季结束后，`cannjudge/` 机级工作区与
+- 赛季工作区形态（2026-12-27 修订）：CANN 2026 赛季结束后，`cannjudge/` 机级工作区与
   `flagos/` 分组容器已解散，赛季仓以**平铺克隆**为正式镜像形态；`arena.yaml` 不再登记
-  `local_dir`。语义分组由 `arena.yaml` 的 groups 与 `arena.py link` 生成的 `groups/` 软链视图
-  承担，物理布局保持平铺。未来赛季若重建机级工作区，再按需恢复 `local_dir` 登记。
+  `local_dir`。语义分组由 `arena.yaml`、`INDEX.md` 与 `arena.py list/tree` 承担，物理布局保持平铺，
+  不生成 `groups/` 等语义目录。未来赛季若重建机级工作区，再按需恢复 `local_dir` 登记。
 - 例外（2026-12-02）：`holtwood-systems/models/` 是 GGUF 模型共享目录（不入库），
   各仓 README 以 `../models/` 相对路径引用；`holtwood-genomics/minibwa` 是
   minibwa-rust pin 住的 C 参考副本（无 origin，故意不建仓）。
