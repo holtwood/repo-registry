@@ -9,7 +9,7 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 审计日期和总数以徽章为准；数据由 `scripts/audit.py` 刷新，口径见 [methodology.md](methodology.md)。
 
 <!-- AUTO:start badges -->
-![审计日期](https://img.shields.io/badge/审计-2026--12--22-4c9) ![仓库总数](https://img.shields.io/badge/仓库-172-4c9) ![公开](https://img.shields.io/badge/公开-95-blue) ![Fork](https://img.shields.io/badge/Fork-32-orange) ![竞赛](https://img.shields.io/badge/竞赛-3-blue) ![赛题](https://img.shields.io/badge/赛题-15-orange) ![文档站](https://img.shields.io/badge/文档站-docsify-8A2BE2)
+![审计日期](https://img.shields.io/badge/审计-2026--12--22-4c9) ![仓库总数](https://img.shields.io/badge/仓库-172-4c9) ![公开](https://img.shields.io/badge/公开-95-blue) ![Fork](https://img.shields.io/badge/Fork-32-orange) ![竞赛](https://img.shields.io/badge/竞赛-3-blue) ![赛题](https://img.shields.io/badge/赛题-18-orange) ![文档站](https://img.shields.io/badge/文档站-docsify-8A2BE2)
 <!-- AUTO:end badges -->
 
 ## 账号分工
@@ -51,11 +51,11 @@ holtwood 名下 GitHub 仓库的权威地图：账号怎么分工、仓库归哪
 | 比赛 | 平台 | 赛期 | 题数 | 状态 | 题面页 |
 |---|---|---|---|---|---|
 | 昇腾AI行业创新大赛——2026电力行业算子专场 | CANNJudge 昇腾算子判题平台 | 2026-09-20 ~ 2026-11-06 | 10 | 已结束 | [题目列表](https://cannjudge.cn/public/2026_electronic) |
-| CANNJudge 2026 十月天梯赛 | CANNJudge 昇腾算子判题平台 | 2026-10 | 4 | 已结束 | - |
-| 2026 CANN 挑战赛西北赛区初赛 | CANN 挑战赛 | 2026 | 1 | 已归档 | - |
+| CANNJudge 2026 十月天梯赛 | CANNJudge 昇腾算子判题平台 | 2026-10-14 ~ 2026-11-30 | 7 | 已结束 | [题目列表](https://cannjudge.cn/public/ladder_october) |
+| 2026 CANN 挑战赛西北赛区初赛 | CANN 挑战赛 | 2026 | 1 | 已收官 | - |
 <!-- AUTO:end competitions-index -->
 
-2026-11-06：CANN 2026 电力行业算子专场已结束；十月天梯赛与早期 CANN 挑战赛已归档。逐题明细见 [catalog/competitions.md](catalog/competitions.md)。
+2026-11-06：CANN 2026 电力行业算子专场已结束；十月天梯赛已结束，早期 CANN 挑战赛已收官。逐题明细见 [catalog/competitions.md](catalog/competitions.md)。
 
 ## 文档站与主题索引
 

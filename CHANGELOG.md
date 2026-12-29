@@ -3,6 +3,11 @@
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
 
+## 2026-12-28
+
+### Changed
+- 同步 CANNJudge/CANN 2026 公开赛题目录：十月天梯赛补齐 7 题、精确赛期与题面页，补登各题 `problem_id` 与难度；挑战赛状态改为「已收官」，评测环境精确为 Ascend 910B2。公开仓仍不收录私有解题仓库名、路径或内容。
+
 ## 2026-12-27
 
 ### Changed
