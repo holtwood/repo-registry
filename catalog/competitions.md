@@ -15,7 +15,7 @@
 | 平台 | [CANNJudge 昇腾算子判题平台](https://cannjudge.cn) |
 | 赛期 | 2026-09-20 ~ 2026-11-06 |
 | 状态 | 已结束 |
-| 评测环境 | CANN 9.0.0 · Ascend 910B |
+| 评测环境 | CANN 9.0.0 · Ascend 910B2 |
 | 题面页 | [https://cannjudge.cn/public/2026_electronic](https://cannjudge.cn/public/2026_electronic) |
 
 | 题号 | 题目 | problem_id | 难度 |
@@ -38,17 +38,20 @@
 | 项 | 值 |
 |---|---|
 | 平台 | [CANNJudge 昇腾算子判题平台](https://cannjudge.cn) |
-| 赛期 | 2026-10 |
+| 赛期 | 2026-10-14 ~ 2026-11-30 |
 | 状态 | 已结束 |
-| 评测环境 | CANN 9.0.0 · Ascend 910B |
-| 题面页 | - |
+| 评测环境 | CANN 9.0.0 · Ascend 910B2 |
+| 题面页 | [https://cannjudge.cn/public/ladder_october](https://cannjudge.cn/public/ladder_october) |
 
 | 题号 | 题目 | problem_id | 难度 |
 |---|---|---|---|
-| 01 | [共享操作数双路乘法与归约融合算子 ConfusionMulGrad](https://cannjudge.cn/public/ladder_october/confusionmulgrad) | - | - |
-| 02 | [转置卷积算子 ConvTranspose2D](https://cannjudge.cn/public/ladder_october/convtranspose2d) | - | - |
-| 03 | [FlashAttention 注意力算子](https://cannjudge.cn/public/ladder_october/flashattention) | - | - |
-| 04 | [MhcSinkhornGrad 反向算子](https://cannjudge.cn/public/ladder_october/mhcsinkhorngrad) | - | - |
+| 01 | [共享操作数双路乘法与归约融合算子 ConfusionMulGrad](https://cannjudge.cn/public/ladder_october/confusionmulgrad) | `6acef021e769892927127ff1` | 2 |
+| 02 | [转置卷积算子 ConvTranspose2D](https://cannjudge.cn/public/ladder_october/convtranspose2d) | `6acef213e769892927149a50` | 5 |
+| 03 | [FlashAttention 注意力算子](https://cannjudge.cn/public/ladder_october/flashattention) | `6acef0f7e76989292713697f` | 5 |
+| 04 | [MhcSinkhornGrad 反向算子](https://cannjudge.cn/public/ladder_october/mhcsinkhorngrad) | `6acef064e76989292712c8e3` | 3 |
+| 05 | [MultiAddRmsNormDynamicQuant](https://cannjudge.cn/public/ladder_october/multiaddrmsnormdynamicquant) | `6acef047e76989292712aaae` | 2 |
+| 06 | [QuantMatmulSigmoidMulQuant](https://cannjudge.cn/public/ladder_october/quantmatmulsigmoidmulquant) | `6acef084e76989292712e8ef` | 3 |
+| 07 | [Trace](https://cannjudge.cn/public/ladder_october/trace) | `6aceefd6e769892927123166` | 1 |
 <!-- AUTO:end contest-cannjudge-2026-10-ladder -->
 
 ## 2026 CANN 挑战赛西北赛区初赛
@@ -58,11 +61,11 @@
 |---|---|
 | 平台 | CANN 挑战赛 |
 | 赛期 | 2026 |
-| 状态 | 已归档 |
-| 评测环境 | CANN 9.0.0 · Ascend 910B |
+| 状态 | 已收官 |
+| 评测环境 | CANN 9.0.0 · Ascend 910B2 |
 | 题面页 | - |
 
 | 题号 | 题目 | problem_id | 难度 |
 |---|---|---|---|
-| 01 | SqrtSoftplusTopK | - | - |
+| 01 | SqrtSoftplusTopK | `6a9a9d9ebf41025d60147e04` | - |
 <!-- AUTO:end contest-cann-challenge-2026-northwest -->

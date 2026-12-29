@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-12-28",
   "scope": "只收录公开可访问的信息（比赛名、公开题目页、problem_id、难度）。解题仓库为私有仓库，其名称、路径与内容不进入本仓库（见 methodology.md）。",
   "platforms": {
     "cannjudge": {
@@ -20,7 +20,7 @@
       "period": "2026-09-20 ~ 2026-11-06",
       "page": "https://cannjudge.cn/public/2026_electronic",
       "status": "已结束",
-      "env": "CANN 9.0.0 · Ascend 910B",
+      "env": "CANN 9.0.0 · Ascend 910B2",
       "problems": [
         {
           "seq": "01",
@@ -98,39 +98,60 @@
       "key": "cannjudge-2026-10-ladder",
       "platform": "cannjudge",
       "title": "CANNJudge 2026 十月天梯赛",
-      "contest_id": null,
-      "period": "2026-10",
-      "page": null,
+      "contest_id": "6aced8d2e769892927fdb17f",
+      "period": "2026-10-14 ~ 2026-11-30",
+      "page": "https://cannjudge.cn/public/ladder_october",
       "status": "已结束",
-      "env": "CANN 9.0.0 · Ascend 910B",
+      "env": "CANN 9.0.0 · Ascend 910B2",
       "problems": [
         {
           "seq": "01",
           "title": "共享操作数双路乘法与归约融合算子 ConfusionMulGrad",
-          "problem_id": null,
-          "difficulty": null,
+          "problem_id": "6acef021e769892927127ff1",
+          "difficulty": 2,
           "page": "https://cannjudge.cn/public/ladder_october/confusionmulgrad"
         },
         {
           "seq": "02",
           "title": "转置卷积算子 ConvTranspose2D",
-          "problem_id": null,
-          "difficulty": null,
+          "problem_id": "6acef213e769892927149a50",
+          "difficulty": 5,
           "page": "https://cannjudge.cn/public/ladder_october/convtranspose2d"
         },
         {
           "seq": "03",
           "title": "FlashAttention 注意力算子",
-          "problem_id": null,
-          "difficulty": null,
+          "problem_id": "6acef0f7e76989292713697f",
+          "difficulty": 5,
           "page": "https://cannjudge.cn/public/ladder_october/flashattention"
         },
         {
           "seq": "04",
           "title": "MhcSinkhornGrad 反向算子",
-          "problem_id": null,
-          "difficulty": null,
+          "problem_id": "6acef064e76989292712c8e3",
+          "difficulty": 3,
           "page": "https://cannjudge.cn/public/ladder_october/mhcsinkhorngrad"
+        },
+        {
+          "seq": "05",
+          "title": "MultiAddRmsNormDynamicQuant",
+          "problem_id": "6acef047e76989292712aaae",
+          "difficulty": 2,
+          "page": "https://cannjudge.cn/public/ladder_october/multiaddrmsnormdynamicquant"
+        },
+        {
+          "seq": "06",
+          "title": "QuantMatmulSigmoidMulQuant",
+          "problem_id": "6acef084e76989292712e8ef",
+          "difficulty": 3,
+          "page": "https://cannjudge.cn/public/ladder_october/quantmatmulsigmoidmulquant"
+        },
+        {
+          "seq": "07",
+          "title": "Trace",
+          "problem_id": "6aceefd6e769892927123166",
+          "difficulty": 1,
+          "page": "https://cannjudge.cn/public/ladder_october/trace"
         }
       ]
     },
@@ -141,13 +162,13 @@
       "contest_id": null,
       "period": "2026",
       "page": null,
-      "status": "已归档",
-      "env": "CANN 9.0.0 · Ascend 910B",
+      "status": "已收官",
+      "env": "CANN 9.0.0 · Ascend 910B2",
       "problems": [
         {
           "seq": "01",
           "title": "SqrtSoftplusTopK",
-          "problem_id": null,
+          "problem_id": "6a9a9d9ebf41025d60147e04",
           "difficulty": null,
           "page": null
         }
